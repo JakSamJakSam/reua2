@@ -1,0 +1,97 @@
+.about_us {
+  padding: 100px 0;
+  background-color: var(--navy);
+  color: var(--white);
+
+  .eyebrow {
+    color: var(--yellow);
+  }
+
+  h1 {
+    margin-bottom: 15px;
+  }
+
+  .lead {
+    font-size: 32px;
+  }
+
+}
+
+.fond_works {
+  .works {
+    display: flex;
+    padding: 80px 0;
+    gap: 24px;
+
+    .work {
+      font-size: 22px;
+      line-height: 160%;
+      font-weight: 500;
+      background-color: var(--sky);
+      padding: 32px;
+      flex: 1 1 auto;
+      width: 100%;
+    }
+  }
+}
+
+.mission {
+  padding: 96px 0;
+  background-color: var(--blue);
+  color: var(--white);
+
+  .eyebrow {
+    color: var(--yellow)
+  }
+
+  .lead {
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 112%;
+    margin-bottom: 32px;
+  }
+
+}
+
+.directions {
+  padding: 96px 0;
+
+  h2 {
+    font-size: 44px;
+    font-weight: 900;
+  }
+
+  ol {
+    list-style: none;
+    counter-reset: step;
+    display: flex;
+    gap: 24px;
+
+    li {
+      border: 1px solid #c9d3e4;
+      border-radius: 16px;
+      padding: 32px;
+      flex: 1 1 auto;
+      width: 100%;
+      counter-increment: step;
+
+      &::before {
+        content: counter(step, decimal-leading-zero);
+        font-size: 26px;
+        font-weight: 800;
+        margin-bottom: 8px;
+        color: var(--blue);
+      }
+
+      h3 {
+        font-size: 26px;
+        line-height: 130%;
+        font-weight: 800;
+      }
+      p {
+        margin: 16px 0;
+      }
+
+    }
+  }
+}
