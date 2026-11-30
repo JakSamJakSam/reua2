@@ -4102,7 +4102,7 @@ Side menu
 }
 
 .about_us {
-  padding: 100px 0;
+  padding: 48px 0;
   background-color: var(--navy);
   color: var(--white);
 }
@@ -4113,13 +4113,14 @@ Side menu
   margin-bottom: 15px;
 }
 .about_us .lead {
-  font-size: 32px;
+  font-size: 17px;
 }
 
 .fond_works .works {
   display: flex;
-  padding: 80px 0;
-  gap: 24px;
+  padding: 40px 0;
+  gap: 12px;
+  flex-direction: column;
 }
 .fond_works .works .work {
   font-size: 22px;
@@ -4133,31 +4134,36 @@ Side menu
 }
 
 .mission {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--blue);
   color: var(--white);
 }
 .mission .eyebrow {
   color: var(--yellow);
 }
-.mission .lead {
-  font-size: 32px;
+.mission .lead p {
+  font-size: 22px;
   font-weight: 900;
   line-height: 112%;
   margin-bottom: 32px;
 }
+.mission p {
+  font-size: 14px;
+}
 
 .directions {
-  padding: 96px 0;
+  padding: 48px 0;
 }
 .directions h2 {
-  font-size: 44px;
+  font-size: 28px;
   font-weight: 900;
+  margin-bottom: 20px;
 }
 .directions ol {
   list-style: none;
   counter-reset: step;
   display: flex;
+  flex-direction: column;
   gap: 24px;
 }
 .directions ol li {
@@ -4170,13 +4176,13 @@ Side menu
 }
 .directions ol li::before {
   content: counter(step, decimal-leading-zero);
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 800;
   margin-bottom: 8px;
   color: var(--blue);
 }
 .directions ol li h3 {
-  font-size: 26px;
+  font-size: 18px;
   line-height: 130%;
   font-weight: 800;
 }
@@ -4186,7 +4192,7 @@ Side menu
 
 .chef {
   background-color: var(--sky);
-  padding: 40px 0;
+  padding: 10px 0;
 }
 .chef .row {
   display: flex;
@@ -4196,7 +4202,7 @@ Side menu
 .chef .row .photo {
   flex: 1 1 auto;
   width: 30%;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
 }
@@ -4208,7 +4214,7 @@ Side menu
 .chef .row .biography {
   flex: 2 2 auto;
   width: 60%;
-  padding: 0 40px;
+  padding: 0 10px;
 }
 .chef .row .biography h1 {
   font-size: 44px;
@@ -4231,7 +4237,7 @@ Side menu
   list-style-type: none;
 }
 .staffs ul li {
-  width: 24%;
+  width: 100%;
   display: block;
   text-align: center;
 }
@@ -4249,4 +4255,56 @@ Side menu
   text-align: center;
 }
 
-/*# sourceMappingURL=main-2026-11-20.css.map */
+@media (min-width: 720px) {
+  .about_us {
+    padding: 100px 0;
+  }
+  .about_us .lead {
+    font-size: 32px;
+  }
+  .fond_works {
+    padding: 80px 0;
+    gap: 24px;
+  }
+  .fond_works .works {
+    flex-direction: row;
+  }
+  .mission {
+    padding: 96px 0;
+  }
+  .mission .lead p {
+    font-size: 32px;
+  }
+  .mission p {
+    font-size: unset;
+  }
+  .directions {
+    padding: 96px 0;
+  }
+  .directions h2 {
+    font-size: 44px;
+  }
+  .directions ol {
+    flex-direction: row;
+  }
+  .directions ol li::before {
+    font-size: 26px;
+  }
+  .directions ol li h3 {
+    font-size: 26px;
+  }
+  .chef {
+    padding: 40px 0;
+  }
+  .chef .row .photo {
+    display: flex;
+  }
+  .chef .row .biography {
+    padding: 0 40px;
+  }
+  .staffs ul li {
+    width: 24%;
+  }
+}
+
+/*# sourceMappingURL=main-2026-11-30.css.map */

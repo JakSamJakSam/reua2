@@ -1,5 +1,7 @@
+@use "sass:map";
+
 .about_us {
-  padding: 100px 0;
+  padding: 48px 0;
   background-color: var(--navy);
   color: var(--white);
 
@@ -12,7 +14,7 @@
   }
 
   .lead {
-    font-size: 32px;
+    font-size: 17px;
   }
 
 }
@@ -20,8 +22,9 @@
 .fond_works {
   .works {
     display: flex;
-    padding: 80px 0;
-    gap: 24px;
+    padding: 40px 0;
+    gap: 12px;
+    flex-direction: column;
 
     .work {
       font-size: 22px;
@@ -37,7 +40,7 @@
 }
 
 .mission {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--blue);
   color: var(--white);
 
@@ -46,26 +49,34 @@
   }
 
   .lead {
-    font-size: 32px;
-    font-weight: 900;
-    line-height: 112%;
-    margin-bottom: 32px;
+    p {
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 112%;
+      margin-bottom: 32px;
+    }
+  }
+
+  p {
+    font-size: 14px;
   }
 
 }
 
 .directions {
-  padding: 96px 0;
+  padding: 48px 0;
 
   h2 {
-    font-size: 44px;
+    font-size: 28px;
     font-weight: 900;
+    margin-bottom: 20px;
   }
 
   ol {
     list-style: none;
     counter-reset: step;
     display: flex;
+    flex-direction: column;
     gap: 24px;
 
     li {
@@ -78,17 +89,18 @@
 
       &::before {
         content: counter(step, decimal-leading-zero);
-        font-size: 26px;
+        font-size: 22px;
         font-weight: 800;
         margin-bottom: 8px;
         color: var(--blue);
       }
 
       h3 {
-        font-size: 26px;
+        font-size: 18px;
         line-height: 130%;
         font-weight: 800;
       }
+
       p {
         margin: 16px 0;
       }
@@ -99,8 +111,9 @@
 
 .chef {
   background-color: var(--sky);
-  padding: 40px 0;
-  .row{
+  padding: 10px 0;
+
+  .row {
     display: flex;
     flex-direction: row;
     gap: 40px;
@@ -108,7 +121,7 @@
     .photo {
       flex: 1 1 auto;
       width: 30%;
-      display: flex;
+      display: none;
       align-items: center;
       justify-content: center;
 
@@ -118,16 +131,18 @@
         border-radius: 100%;
       }
     }
+
     .biography {
       flex: 2 2 auto;
       width: 60%;
-      padding: 0 40px;
+      padding: 0 10px;
 
       h1 {
         font-size: 44px;
         font-weight: 900;
         margin-bottom: 20px;
       }
+
       p {
         font-size: 16px;
         font-weight: 500;
@@ -148,17 +163,20 @@
     list-style-type: none;
 
     li {
-      width: 24%;
+      width: 100%;
       display: block;
       text-align: center;
+
       img {
         border-radius: 100%;
       }
+
       .fio {
         font-size: 18px;
         font-weight: 800;
         text-align: center;
       }
+
       .position {
         font-size: 14px;
         font-weight: 500;
@@ -166,5 +184,78 @@
       }
     }
 
+  }
+}
+
+@media (min-width: map.get($grid-breakpoints, md)) {
+  .about_us {
+    padding: 100px 0;
+
+    .lead {
+      font-size: 32px;
+    }
+  }
+  .fond_works {
+    padding: 80px 0;
+    gap: 24px;
+
+    .works {
+      flex-direction: row;
+    }
+  }
+  .mission {
+    padding: 96px 0;
+
+    .lead {
+      p {
+        font-size: 32px;
+      }
+    }
+
+    p {
+      font-size: unset;
+    }
+
+  }
+  .directions {
+    padding: 96px 0;
+
+    h2 {
+      font-size: 44px;
+    }
+
+    ol {
+      flex-direction: row;
+
+      li {
+        &::before {
+          font-size: 26px;
+        }
+
+        h3 {
+          font-size: 26px;
+        }
+      }
+    }
+  }
+  .chef {
+    padding: 40px 0;
+
+    .row {
+      .photo {
+        display: flex;
+      }
+
+      .biography {
+        padding: 0 40px;
+      }
+    }
+  }
+  .staffs {
+    ul {
+      li {
+        width: 24%;
+      }
+    }
   }
 }
