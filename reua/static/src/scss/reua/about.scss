@@ -31,6 +31,7 @@
       padding: 32px;
       flex: 1 1 auto;
       width: 100%;
+      border-radius: 16px;
     }
   }
 }
@@ -93,5 +94,77 @@
       }
 
     }
+  }
+}
+
+.chef {
+  background-color: var(--sky);
+  padding: 40px 0;
+  .row{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+
+    .photo {
+      flex: 1 1 auto;
+      width: 30%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 100%;
+      }
+    }
+    .biography {
+      flex: 2 2 auto;
+      width: 60%;
+      padding: 0 40px;
+
+      h1 {
+        font-size: 44px;
+        font-weight: 900;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 140%;
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+
+.staffs {
+  ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    list-style-type: none;
+
+    li {
+      width: 24%;
+      display: block;
+      text-align: center;
+      img {
+        border-radius: 100%;
+      }
+      .fio {
+        font-size: 18px;
+        font-weight: 800;
+        text-align: center;
+      }
+      .position {
+        font-size: 14px;
+        font-weight: 500;
+        text-align: center;
+      }
+    }
+
   }
 }
