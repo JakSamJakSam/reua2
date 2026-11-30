@@ -4097,5 +4097,156 @@ Side menu
     width: unset;
   }
 }
+.news-text * {
+  font-family: Montserrat, sans-serif !important;
+}
+
+.about_us {
+  padding: 100px 0;
+  background-color: var(--navy);
+  color: var(--white);
+}
+.about_us .eyebrow {
+  color: var(--yellow);
+}
+.about_us h1 {
+  margin-bottom: 15px;
+}
+.about_us .lead {
+  font-size: 32px;
+}
+
+.fond_works .works {
+  display: flex;
+  padding: 80px 0;
+  gap: 24px;
+}
+.fond_works .works .work {
+  font-size: 22px;
+  line-height: 160%;
+  font-weight: 500;
+  background-color: var(--sky);
+  padding: 32px;
+  flex: 1 1 auto;
+  width: 100%;
+  border-radius: 16px;
+}
+
+.mission {
+  padding: 96px 0;
+  background-color: var(--blue);
+  color: var(--white);
+}
+.mission .eyebrow {
+  color: var(--yellow);
+}
+.mission .lead {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 112%;
+  margin-bottom: 32px;
+}
+
+.directions {
+  padding: 96px 0;
+}
+.directions h2 {
+  font-size: 44px;
+  font-weight: 900;
+}
+.directions ol {
+  list-style: none;
+  counter-reset: step;
+  display: flex;
+  gap: 24px;
+}
+.directions ol li {
+  border: 1px solid #c9d3e4;
+  border-radius: 16px;
+  padding: 32px;
+  flex: 1 1 auto;
+  width: 100%;
+  counter-increment: step;
+}
+.directions ol li::before {
+  content: counter(step, decimal-leading-zero);
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: var(--blue);
+}
+.directions ol li h3 {
+  font-size: 26px;
+  line-height: 130%;
+  font-weight: 800;
+}
+.directions ol li p {
+  margin: 16px 0;
+}
+
+.chef {
+  background-color: var(--sky);
+  padding: 40px 0;
+}
+.chef .row {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+.chef .row .photo {
+  flex: 1 1 auto;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.chef .row .photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 100%;
+}
+.chef .row .biography {
+  flex: 2 2 auto;
+  width: 60%;
+  padding: 0 40px;
+}
+.chef .row .biography h1 {
+  font-size: 44px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+.chef .row .biography p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 140%;
+  margin-bottom: 20px;
+}
+
+.staffs ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  list-style-type: none;
+}
+.staffs ul li {
+  width: 24%;
+  display: block;
+  text-align: center;
+}
+.staffs ul li img {
+  border-radius: 100%;
+}
+.staffs ul li .fio {
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+}
+.staffs ul li .position {
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
 
 /*# sourceMappingURL=main-2026-11-20.css.map */
