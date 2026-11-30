@@ -254,10 +254,10 @@ function init_modal() {
   const closeM = (mdl) => () => mdl.classList.remove('open');
 
   document.addEventListener('click', (event) => {
-    event.stopPropagation();
-    event.preventDefault();
     const trigger = event.target.closest('[data-modal-open]');
     if (trigger) {
+      event.stopPropagation();
+      event.preventDefault();
       const selector = trigger.dataset.modalOpen;
       const element = document.querySelector(selector);
       openM(element);
@@ -265,15 +265,13 @@ function init_modal() {
   });
   document.querySelectorAll('[data-bs-dismiss="modal"]').forEach((closeButton) => {
     const modal = closeButton.closest('[role="dialog"]');
-    console.log(closeButton);
-    console.log(modal);
     closeButton.addEventListener('click', closeM(modal));
     modal.addEventListener('click', e => {
       if (e.target === modal) closeM();
     });
-  });
-  addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeM();
+    addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeM(modal)();
+    });
   });
   $('#mform').addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -286,6 +284,7 @@ function init_modal() {
       },
     });
     if (response.redirected) {
+      const mbox = form.closest('.mbox');
       mbox.classList.add('sent');
       form.reset();
     } else {
