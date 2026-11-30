@@ -133,11 +133,12 @@ class FeedbackFormView(FormView):
 class AboutView(BreadCrumbsMixin, TemplateView):
     bc = [{'title': _("Про фонд")}]
     page_title = _("Хто ми?")
-    template_name = "2026/index/about.html"
+    template_name = "2026/index/about_new.html"
 
     def get_context_data(self, *args, **kwargs):
         ctx = super().get_context_data(*args, **kwargs)
         ctx['staffs'] = Staff.objects.all()
+        ctx['chef'] = ctx['staffs'][0]
         return ctx
 
 

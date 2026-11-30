@@ -80,7 +80,7 @@ function init_maps() {
     E = [[0, 10], [0, 3], [10, 13], [3, 12], [13, 14], [12, 11], [11, 6], [6, 8], [8, 9], [9, 7], [7, 2], [6, 1], [1, 4], [4, 16], [16, 15], [15, 17], [15, 5]];
   } else {
     const mp = document.querySelector('#map_points');
-    if (!mp) return ;
+    if (!mp) return;
     const points = JSON.parse(mp.textContent);
     const SVGMap = map.querySelector("svg");
     M = points.map(point => {
@@ -164,7 +164,7 @@ function init_animation_screen() {
 function init_counters() {
   const fmt = n => Math.round(n).toLocaleString(document.documentElement.lang);
 
-  function count(el, from, to, dur = 1400, formatter=fmt) {
+  function count(el, from, to, dur = 1400, formatter = fmt) {
     if (reduce) {
       el.textContent = fmt(to);
       return;
@@ -244,35 +244,34 @@ function init_footer() {
 
 // модалка «Напишіть нам»
 function init_modal() {
-  const modal = $('#feedback_modal');
   const openM = (mdl) => {
     const mbox = mdl.querySelector('.mbox');
     mbox.classList.remove('sent');
-    modal.classList.add('open');
+    mdl.classList.add('open');
     setTimeout(() => mbox.focus(), 300);
   };
 
-  const closeM = () => modal.classList.remove('open');
+  const closeM = (mdl) => () => mdl.classList.remove('open');
 
   document.addEventListener('click', (event) => {
     const trigger = event.target.closest('[data-modal-open]');
     if (trigger) {
+      event.stopPropagation();
+      event.preventDefault();
       const selector = trigger.dataset.modalOpen;
       const element = document.querySelector(selector);
-      const offcanvas = document.getElementById('menuOffcanvas');
-      if (offcanvas) Offcanvas.getInstance(offcanvas)?.hide();
       openM(element);
-
     }
   });
-
-  $('#closeM').addEventListener('click', closeM);
-  $('#closeM2').addEventListener('click', closeM);
-  modal.addEventListener('click', e => {
-    if (e.target === modal) closeM();
-  });
-  addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeM();
+  document.querySelectorAll('[data-bs-dismiss="modal"]').forEach((closeButton) => {
+    const modal = closeButton.closest('[role="dialog"]');
+    closeButton.addEventListener('click', closeM(modal));
+    modal.addEventListener('click', e => {
+      if (e.target === modal) closeM();
+    });
+    addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeM(modal)();
+    });
   });
   $('#mform').addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -285,6 +284,7 @@ function init_modal() {
       },
     });
     if (response.redirected) {
+      const mbox = form.closest('.mbox');
       mbox.classList.add('sent');
       form.reset();
     } else {
@@ -361,7 +361,7 @@ function init_monitoring_map() {
     }
   })();
   // виноска «Центр моніторингу»: зменшена копія монітора з блоку вище + лінія від хаба (у Києві)
-  const gadmonitor =  $('.gad.monitor');
+  const gadmonitor = $('.gad.monitor');
   if (gadmonitor) {
     const mm = gadmonitor.cloneNode(true);
     mm.classList.remove('gad');

@@ -1,0 +1,245 @@
+{% extends "reua_base_2026.html" %}
+{% load thumbnail %}
+{% load static %}
+{% load i18n %}
+{% load request_heplers %}
+
+{% block title %}
+    {% trans "Про нас" %}
+{% endblock %}
+
+{% block body %}
+    {{ block.super }}
+    <section class="about_us">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <div class="eyebrow">{% trans "Про нас" %}</div>
+                    <h1>{% trans "Відбудуємо нашу Україну" %}</h1>
+                </div>
+            </div>
+            <div class="about_us-row">
+                <div class="rv lead" style="--d:.15s">
+                    <p>
+                        {% blocktrans %}
+                            Благодійний Фонд «Відбудуємо нашу Україну» (Rebuild Our Ukraine, REUA) — український фонд,
+                            заснований у
+                            травні 2022 року для підтримки відновлення та розвитку громад України.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="fond_works">
+        <div class="wrap">
+            <div class="works">
+                <div class="work">
+                    {% blocktrans %}
+                        Фонд працює над розвитком децентралізованого водопостачання, підтримує критично важливі об’єкти
+                        та
+                        допомагає громадам залучати фінансування для вирішення нагальних інфраструктурних потреб.
+                    {% endblocktrans %}
+                </div>
+                <div class="work">
+                    {% blocktrans %}
+                        У своїй роботі REUA об’єднує зусилля міжнародних донорів, державних інституцій, бізнесу та
+                        місцевих
+                        громад, щоб перетворювати наявні ресурси й експертизу на практичні рішення.
+                    {% endblocktrans %}
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="mission">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <div class="eyebrow">{% trans "Наша місія" %}</div>
+                </div>
+            </div>
+            <div class="mission-row">
+                <div class="rv lead" style="--d:.15s">
+                    <p>
+
+                        {% blocktrans %}
+                            &laquo;Сприяти відновленню та розвитку України, поєднуючи потреби громад із можливостями
+                            партнерів,
+                            експертизою та фінансовими ресурсами&raquo;
+                        {% endblocktrans %}
+                    </p>
+                </div>
+                <p>
+                    {% blocktrans %}
+                        Ми переконані, що ефективне відновлення починається з розуміння реальних потреб людей і потребує
+                        фахового підходу, відповідального планування та співпраці між різними секторами.
+                    {% endblocktrans %}
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="directions">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Напрями діяльності" %}</h2>
+                </div>
+            </div>
+            <ol style=" " class="ps-5">
+                <li class="fw-bold h5">
+                    <h3>{% trans "Децентралізоване водопостачання" %}</h3>
+                    <p class="text fw-bold">
+                        {% blocktrans %}
+                            ReH₂O — національна програма розвитку децентралізованої мережі постачання питної води в
+                            Україні.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="text">
+                        {% blocktrans %}
+                            Фонд розвиває мережу модульних станцій очищення води в медичних закладах і територіальних
+                            громадах.
+                            Вони
+                            забезпечують локальний доступ до безпечної питної води та доповнюють централізовані системи
+                            водопостачання, зокрема там, де їхня робота може бути порушена.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li class="fw-bold h5">
+                    <h3>{% trans "Підтримка критично важливої інфраструктури" %}</h3>
+                    <p class="text fw-bold">
+                        {% blocktrans %}
+                            REUA реалізує проєкти, що допомагають забезпечувати безперебійну роботу важливих для громад
+                            об’єктів.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="text">
+                        {% blocktrans %}
+                            Один із напрямів — теплопостачання. Зокрема, фонд реалізував проєкт із передачі
+                            блочно-модульної
+                            котельні потужністю 2,8 МВт для потреб «Центру інноваційних технологій охорони здоров’я».
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li class="fw-bold h5">
+                    <h3>{% trans "Залучення фінансування та інвестицій" %}</h3>
+                    <p class="text fw-bold">
+                        {% blocktrans %}
+                            Фонд допомагає громадам знаходити фінансові можливості для реалізації інфраструктурних
+                            проєктів,
+                            які
+                            складно профінансувати власними силами.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="text">
+                        {% blocktrans %}
+                            REUA сприяє визначенню потенційних джерел фінансування, пошуку міжнародних донорів та
+                            інвесторів
+                            і
+                            налагодженню партнерств для залучення міжнародних ресурсів і приватного капіталу.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+            </ol>
+
+        </div>
+    </section>
+    <section class="chef">
+        <div class="wrap">
+            <div class="row">
+                <div class="photo">
+                    {% if chef.photo %}
+                        {% thumbnail chef.photo "500x500" format="PNG" upscale=True crop='center' as im %}
+                            <img src="{{ im.url }}" class="rounded-circle"
+                                 alt="{{ chef.localized_name }}"
+                            />
+                        {% endthumbnail %}
+                    {% endif %}
+
+                </div>
+                <div class="biography">
+                    <div class="head-row">
+                        <div class="rv">
+                            <div class="eyebrow">{% trans "Засновник і президент фонду" %}</div>
+                            <h1>{{ chef.localized_name }}</h1>
+                        </div>
+                    </div>
+
+                    <p class="fw-bold">
+                        {% blocktrans %}
+                            Олег Кленін — засновник і президент благодійного фонду «Відбудуємо нашу Україну», доктор
+                            економічних
+                            наук,
+                            професор.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="">
+                        {% blocktrans %}
+                            Має понад 30 років професійного досвіду в управлінні підприємствами та реалізації проєктів у
+                            промисловості,
+                            машинобудуванні, будівництві й енергетиці. Його досвід охоплює модернізацію виробничих
+                            потужностей,
+                            управління інвестиційними проєктами, розвиток систем водопостачання та водопідготовки, а
+                            також
+                            упровадження
+                            рішень з енергоефективності.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="">
+                        {% blocktrans %}
+                            Після початку повномасштабного вторгнення заснував REUA, щоб спрямувати свій професійний
+                            досвід на
+                            підтримку
+                            українських громад.
+                        {% endblocktrans %}
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="staffs">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Команда" %}</h2>
+                </div>
+            </div>
+            <ul>
+                {% for staff in staffs %}
+                    <li>
+                        <a href="#" class="d-block text-center text-dark text-decoration-none"
+                           data-modal-open="#staff_{{ staff.pk }}">
+                            {% if staff.photo %}
+                                {% thumbnail staff.photo "150x150" format="PNG" upscale=True crop='center' as im %}
+                                    <img src="{{ im.url }}" class="rounded-circle"
+                                         alt="{{ staff.localized_name }}"
+                                    />
+                                {% endthumbnail %}
+                            {% endif %}
+                            <div class="fio">{{ staff.localized_name }}</div>
+                            <div class="position">{{ staff.localized_position }}</div>
+                        </a>
+                    </li>
+                {% endfor %}
+            </ul>
+            {% for staff in staffs %}
+                <div class="reua-modal" id="staff_{{ staff.pk }}" role="dialog" aria-modal="true">
+                    <div class="mbox" tabindex="-1">
+                        <button class="mclose" type="button" data-bs-dismiss="modal" aria-label="{% trans "Закрити" %}">✕</button>
+                        {% thumbnail staff.photo "100x100" format="PNG" upscale=True crop='center' as im %}
+                            <img src="{{ im.url }}" class="rounded-circle"
+                                 alt="{{ staff.localized_name }}">
+                        {% endthumbnail %}
+                        <div class="ms-3">
+                            <div class="fs-4">{{ staff.localized_name }}</div>
+                            <div>{{ staff.localized_position }}</div>
+                        </div>
+                        <div class="modal-body mb-5">
+                            {{ staff.localized_descriprion|bleach_sanitarize|safe }}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+{% endblock %}
