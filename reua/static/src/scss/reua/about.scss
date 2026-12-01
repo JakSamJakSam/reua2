@@ -154,6 +154,10 @@
 }
 
 .staffs {
+  padding: 10px 0;
+  h2 {
+    margin-bottom: 20px;
+  }
   ul {
     display: flex;
     flex-direction: row;
@@ -252,6 +256,9 @@
     }
   }
   .staffs {
+    padding: 40px 0;
+
+
     ul {
       li {
         width: 24%;

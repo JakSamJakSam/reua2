@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 15:10+0200\n"
+"POT-Creation-Date: 2026-12-01 16:12+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,27 +19,21 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: .\reua\admin.py:87 .\reua\models\compaies.py:75
-#: .\reua\models\site_models.py:122
+#: .\reua\models\site_models.py:120
 msgid "Адреса"
 msgstr "Address"
 
 #: .\reua\admin.py:91
-msgid "Коди"
-msgstr "Codes"
+#, fuzzy
+#| msgid "Актуальні проєкти"
+msgid "Соціальні мережі"
+msgstr "Actual projects"
 
-#: .\reua\admin.py:95
-msgid "Призначення ReH₂O"
-msgstr "\"ReH₂O\" assignment"
-
-#: .\reua\admin.py:99
-msgid "Призначення ReCity"
-msgstr "ReCity assignment"
-
-#: .\reua\admin.py:179
+#: .\reua\admin.py:171
 msgid "Опублікувати обрані новини"
 msgstr "Publish selected news"
 
-#: .\reua\admin.py:183
+#: .\reua\admin.py:175
 msgid "Приховати обрані новини"
 msgstr "Hide selected news"
 
@@ -214,7 +208,7 @@ msgstr "Your name"
 msgid "Ваша ідея або пропозиція"
 msgstr "Your idea or suggestion"
 
-#: .\reua\models\compaies.py:11 .\reua\models\site_models.py:317
+#: .\reua\models\compaies.py:11 .\reua\models\site_models.py:313
 msgid "Назва"
 msgstr "Company name"
 
@@ -227,9 +221,9 @@ msgid "Код HTML (aнгл)"
 msgstr "Html (en)"
 
 #: .\reua\models\compaies.py:16 .\reua\models\compaies.py:90
-#: .\reua\models\site_models.py:25 .\reua\models\site_models.py:181
-#: .\reua\models\site_models.py:216 .\reua\models\site_models.py:277
-#: .\reua\models\site_models.py:320
+#: .\reua\models\site_models.py:25 .\reua\models\site_models.py:177
+#: .\reua\models\site_models.py:212 .\reua\models\site_models.py:273
+#: .\reua\models\site_models.py:316
 msgid "Номер за порядком"
 msgstr "Order"
 
@@ -243,14 +237,14 @@ msgstr "Labels of company"
 
 #: .\reua\models\compaies.py:33 .\reua\models\news.py:10
 #: .\reua\models\projects.py:33 .\reua\models\site_models.py:20
-#: .\reua\models\site_models.py:67 .\reua\models\site_models.py:213
+#: .\reua\models\site_models.py:67 .\reua\models\site_models.py:209
 #: .\reua\models\waters.py:9 .\reua\models\waters.py:31
 msgid "Назва (українською)"
 msgstr "Title (ukr)"
 
 #: .\reua\models\compaies.py:34 .\reua\models\news.py:11
 #: .\reua\models\projects.py:34 .\reua\models\site_models.py:21
-#: .\reua\models\site_models.py:68 .\reua\models\site_models.py:214
+#: .\reua\models\site_models.py:68 .\reua\models\site_models.py:210
 #: .\reua\models\waters.py:10
 msgid "Назва (англійською)"
 msgstr "Title (en)"
@@ -279,7 +273,7 @@ msgstr "The company name"
 msgid "Назва компанії (англ.)"
 msgstr "The company name (en)"
 
-#: .\reua\models\compaies.py:70 .\reua\models\site_models.py:215
+#: .\reua\models\compaies.py:70 .\reua\models\site_models.py:211
 msgid "Логотип"
 msgstr "Logotype"
 
@@ -303,14 +297,14 @@ msgstr "City (en)"
 msgid "Адреса (англ.)"
 msgstr "Address (en)"
 
-#: .\reua\models\compaies.py:77 .\reua\models\site_models.py:124
-#: .\reua\models\site_models.py:125
+#: .\reua\models\compaies.py:77 .\reua\models\site_models.py:122
+#: .\reua\models\site_models.py:123
 msgid "Телефон"
 msgstr "Phone number"
 
 #: .\reua\models\compaies.py:79 .\reua\models\site_models.py:119
-#: .\reua\models\site_models.py:217 .\reua\models\site_models.py:304
-#: .\reua\models\site_models.py:316
+#: .\reua\models\site_models.py:213 .\reua\models\site_models.py:300
+#: .\reua\models\site_models.py:312
 msgid "Сайт"
 msgstr "Site"
 
@@ -450,7 +444,7 @@ msgstr "Content (ukr)"
 msgid "Зміст (англійською)"
 msgstr "Content (en)"
 
-#: .\reua\models\news.py:39
+#: .\reua\models\news.py:39 .\reua\models\projects.py:45
 msgid "Дата"
 msgstr "Date"
 
@@ -482,12 +476,6 @@ msgstr "For the city of"
 msgid "Для"
 msgstr "For the"
 
-#: .\reua\models\projects.py:32 .\reua\models\site_models.py:27
-#: .\reua\models\site_models.py:69 .\reua\models\site_models.py:235
-#: .\reua\models\site_models.py:266
-msgid "Тип"
-msgstr "Type"
-
 #: .\reua\models\projects.py:39
 msgid "Детальний опис (українською)"
 msgstr "Detail description (ukr)"
@@ -500,51 +488,51 @@ msgstr "Detail description (en)"
 msgid "Завершено"
 msgstr "Done"
 
-#: .\reua\models\projects.py:52
+#: .\reua\models\projects.py:53
 msgid "Для кого"
 msgstr ""
 
-#: .\reua\models\projects.py:53
+#: .\reua\models\projects.py:54
 msgid "Назва населеного пункту"
 msgstr ""
 
-#: .\reua\models\projects.py:54
+#: .\reua\models\projects.py:55
 msgid "Назва області"
 msgstr "Region"
 
-#: .\reua\models\projects.py:55
+#: .\reua\models\projects.py:56
 msgid "Назва населеного пункту (англ.)"
 msgstr "Locality (en)"
 
-#: .\reua\models\projects.py:56
+#: .\reua\models\projects.py:57
 msgid "Назва області (англ.)"
 msgstr "Region (en)"
 
-#: .\reua\models\projects.py:57
+#: .\reua\models\projects.py:58
 msgid "Статус"
 msgstr "Status"
 
-#: .\reua\models\projects.py:58
+#: .\reua\models\projects.py:59
 msgid "Статус (англ.)"
 msgstr "Status (en)"
 
-#: .\reua\models\projects.py:107 .\reua\models\projects.py:116
+#: .\reua\models\projects.py:108 .\reua\models\projects.py:117
 msgid "Проєкт"
 msgstr "Project"
 
-#: .\reua\models\projects.py:108
+#: .\reua\models\projects.py:109 .\reua\templates\news\news-base.html:44
 msgid "Проєкти"
 msgstr "Projects"
 
-#: .\reua\models\projects.py:117 .\reua\models\site_models.py:183
+#: .\reua\models\projects.py:118 .\reua\models\site_models.py:179
 msgid "Фото"
 msgstr "Photo"
 
-#: .\reua\models\projects.py:120
+#: .\reua\models\projects.py:121
 msgid "Фото проєкту"
 msgstr "Project photo"
 
-#: .\reua\models\projects.py:121
+#: .\reua\models\projects.py:122
 msgid "Фото проєктів"
 msgstr "Project fotos"
 
@@ -559,6 +547,11 @@ msgstr ""
 #: .\reua\models\site_models.py:26
 msgid "Назва стандартної сторінки"
 msgstr "Flat page title"
+
+#: .\reua\models\site_models.py:27 .\reua\models\site_models.py:69
+#: .\reua\models\site_models.py:231 .\reua\models\site_models.py:262
+msgid "Тип"
+msgstr "Type"
 
 #: .\reua\models\site_models.py:28
 msgid "Сторінка FlatPage"
@@ -588,7 +581,7 @@ msgstr "General menu item"
 msgid "Пункти основного меню"
 msgstr "General menu items"
 
-#: .\reua\models\site_models.py:70 .\reua\models\site_models.py:251
+#: .\reua\models\site_models.py:70 .\reua\models\site_models.py:247
 msgid "Текст"
 msgstr "Text"
 
@@ -612,149 +605,149 @@ msgstr "Founding document"
 msgid "Установчі документи"
 msgstr "Founding documents"
 
-#: .\reua\models\site_models.py:120
-msgid "Код додавання компанії в групу компаній"
-msgstr "Code for adding a company to a group of companies"
-
 #: .\reua\models\site_models.py:121
-msgid "Код додавання компанії в інвестиції"
-msgstr "The code for adding the company to the investment"
-
-#: .\reua\models\site_models.py:123
 msgid "Адреса англійською"
 msgstr "Address (en)"
 
-#: .\reua\models\site_models.py:127 .\reua\models\waters.py:14
+#: .\reua\models\site_models.py:125 .\reua\models\waters.py:14
 msgid "Широта"
 msgstr "Latitude"
 
-#: .\reua\models\site_models.py:128
+#: .\reua\models\site_models.py:126
 msgid "Долгота"
 msgstr "Longitude"
 
+#: .\reua\models\site_models.py:128
+#, fuzzy
+#| msgid "Адреса"
+msgid "Адреса facebook"
+msgstr "Address"
+
+#: .\reua\models\site_models.py:129
+#, fuzzy
+#| msgid "Адреса"
+msgid "Адреса youtube"
+msgstr "Address"
+
 #: .\reua\models\site_models.py:130
-msgid "Текст призначення для ReH2O"
-msgstr ""
+#, fuzzy
+#| msgid "Адреса"
+msgid "Адреса instagram"
+msgstr "Address"
 
 #: .\reua\models\site_models.py:131
-msgid "Текст призначення для ReH2O (англ.)"
-msgstr ""
+#, fuzzy
+#| msgid "Адреса"
+msgid "Адреса linkedin"
+msgstr "Address"
 
-#: .\reua\models\site_models.py:133
-msgid "Текст призначення для ReCity"
-msgstr ""
-
-#: .\reua\models\site_models.py:134
-msgid "Текст призначення для ReCity (англ.)"
-msgstr ""
-
-#: .\reua\models\site_models.py:141 .\reua\models\site_models.py:142
+#: .\reua\models\site_models.py:137 .\reua\models\site_models.py:138
 msgid "Налаштування сайту"
 msgstr "Site settings"
 
-#: .\reua\models\site_models.py:173
+#: .\reua\models\site_models.py:169
 msgid "Ім'я та прізвище (укр)"
 msgstr "Full name (ukr)"
 
-#: .\reua\models\site_models.py:174
+#: .\reua\models\site_models.py:170
 msgid "Ім'я та прізвище (англ)"
 msgstr "Full name (en)"
 
-#: .\reua\models\site_models.py:176
+#: .\reua\models\site_models.py:172
 msgid "Посада (укр)"
 msgstr "Position (ukr)"
 
-#: .\reua\models\site_models.py:177
+#: .\reua\models\site_models.py:173
 msgid "Посада (англ)"
 msgstr "Position (en)"
 
-#: .\reua\models\site_models.py:179
+#: .\reua\models\site_models.py:175
 msgid "Опис (укр)"
 msgstr "Description (ukr)"
 
-#: .\reua\models\site_models.py:180
+#: .\reua\models\site_models.py:176
 msgid "Опис (англ)"
 msgstr "Description (en)"
 
-#: .\reua\models\site_models.py:189
+#: .\reua\models\site_models.py:185
 msgid "Співробітник"
 msgstr "Employee"
 
-#: .\reua\models\site_models.py:190
+#: .\reua\models\site_models.py:186
 msgid "Співробітники"
 msgstr "Employs"
 
-#: .\reua\models\site_models.py:226
+#: .\reua\models\site_models.py:222
 msgid "Партнер"
 msgstr "Partner"
 
-#: .\reua\models\site_models.py:227
+#: .\reua\models\site_models.py:223
 msgid "Партнери"
 msgstr "Partners"
 
-#: .\reua\models\site_models.py:237
+#: .\reua\models\site_models.py:233
 msgid "Валюта"
 msgstr "Currency"
 
-#: .\reua\models\site_models.py:243 .\reua\models\site_models.py:244
-#: .\reua\models\site_models.py:249
+#: .\reua\models\site_models.py:239 .\reua\models\site_models.py:240
+#: .\reua\models\site_models.py:245
 msgid "Банківські реквізити"
 msgstr "Bank details"
 
-#: .\reua\models\site_models.py:250
+#: .\reua\models\site_models.py:246
 msgid "Заголовок"
 msgstr "Header"
 
-#: .\reua\models\site_models.py:257
+#: .\reua\models\site_models.py:253
 msgid "Строка реквізитів"
 msgstr "Attribute"
 
-#: .\reua\models\site_models.py:258
+#: .\reua\models\site_models.py:254
 msgid "Строки реквізитів"
 msgstr "Attributes"
 
-#: .\reua\models\site_models.py:269
+#: .\reua\models\site_models.py:265
 msgid "Положення"
 msgstr "Position"
 
-#: .\reua\models\site_models.py:283 .\reua\models\site_models.py:284
+#: .\reua\models\site_models.py:279 .\reua\models\site_models.py:280
 msgid "Зображення ReH2O та ReCity"
 msgstr "Images of ReH2O and ReCity"
 
-#: .\reua\models\site_models.py:288 .\reua\templates\std\feedback_form.html:7
+#: .\reua\models\site_models.py:284 .\reua\templates\std\feedback_form.html:7
 #: .\reua\templates\std\feedback_form_new.html:4
 msgid "Ім'я"
 msgstr "First name"
 
-#: .\reua\models\site_models.py:289 .\reua\templates\std\feedback_form.html:15
+#: .\reua\models\site_models.py:285 .\reua\templates\std\feedback_form.html:15
 #: .\reua\templates\std\feedback_form_new.html:12
 msgid "Номер телефону"
 msgstr "Phone number"
 
-#: .\reua\models\site_models.py:291 .\reua\models\site_models.py:298
-#: .\reua\models\site_models.py:299 .\reua\templates\std\feedback_form.html:27
+#: .\reua\models\site_models.py:287 .\reua\models\site_models.py:294
+#: .\reua\models\site_models.py:295 .\reua\templates\std\feedback_form.html:27
 #: .\reua\templates\std\feedback_form_new.html:24
 msgid "Повідомлення"
 msgstr "Message"
 
-#: .\reua\models\site_models.py:292
+#: .\reua\models\site_models.py:288
 msgid "Дата та час"
 msgstr ""
 
-#: .\reua\models\site_models.py:311 .\reua\models\site_models.py:312
+#: .\reua\models\site_models.py:307 .\reua\models\site_models.py:308
 msgid "Налаштування сторінки ReH2O"
 msgstr "H2O page settings"
 
-#: .\reua\models\site_models.py:318 .\reua\models\site_models.py:333
-#: .\reua\models\site_models.py:334
+#: .\reua\models\site_models.py:314 .\reua\models\site_models.py:329
+#: .\reua\models\site_models.py:330
 msgid "Відео"
 msgstr ""
 
-#: .\reua\models\site_models.py:319
+#: .\reua\models\site_models.py:315
 msgid "Відео (англ.)"
 msgstr "Video (en)"
 
-#: .\reua\models\site_models.py:321
+#: .\reua\models\site_models.py:317
 msgid "Постер"
 msgstr ""
 
@@ -785,6 +778,8 @@ msgid "Установки очищення води"
 msgstr "Water purification installation"
 
 #: .\reua\templates\2026\index\about.html:9
+#: .\reua\templates\2026\index\about_new.html:8
+#: .\reua\templates\2026\index\about_new.html:17
 msgid "Про нас"
 msgstr "About us"
 
@@ -832,6 +827,7 @@ msgstr ""
 "into practical solutions.        "
 
 #: .\reua\templates\2026\index\about.html:31
+#: .\reua\templates\2026\index\about_new.html:58
 msgid "Наша місія"
 msgstr "Our mission"
 
@@ -863,10 +859,12 @@ msgstr ""
 "cooperation across sectors.        "
 
 #: .\reua\templates\2026\index\about.html:48
+#: .\reua\templates\2026\index\about_new.html:85
 msgid "Напрями діяльності"
 msgstr "Areas of activity"
 
 #: .\reua\templates\2026\index\about.html:51
+#: .\reua\templates\2026\index\about_new.html:90
 msgid "Децентралізоване водопостачання"
 msgstr "Decentralised Water Supply"
 
@@ -901,6 +899,7 @@ msgstr ""
 "disrupted.        "
 
 #: .\reua\templates\2026\index\about.html:67
+#: .\reua\templates\2026\index\about_new.html:108
 msgid "Підтримка критично важливої інфраструктури"
 msgstr "Support for Critical Infrastructure"
 
@@ -931,6 +930,7 @@ msgstr ""
 "Centre for Innovative Healthcare Technologies.        "
 
 #: .\reua\templates\2026\index\about.html:82
+#: .\reua\templates\2026\index\about_new.html:124
 msgid "Залучення фінансування та інвестицій"
 msgstr "Funding and Investment Mobilisation"
 
@@ -962,6 +962,7 @@ msgstr ""
 "funding and private investment.        "
 
 #: .\reua\templates\2026\index\about.html:98
+#: .\reua\templates\2026\index\about_new.html:162
 msgid "Засновник і президент фонду"
 msgstr "Founder and president"
 
@@ -1011,9 +1012,237 @@ msgstr ""
 "communities.        "
 
 #: .\reua\templates\2026\index\about.html:120
+#: .\reua\templates\2026\index\about_new.html:204
 #: .\reua\templates\pages\about.html:93
 msgid "Команда"
 msgstr "Team"
+
+#: .\reua\templates\2026\index\about_new.html:18
+#| msgid "«Відбудуємо нашу Україну»"
+msgid "Відбудуємо нашу Україну"
+msgstr "Rebuild Our Ukraine"
+
+#: .\reua\templates\2026\index\about_new.html:24
+msgid ""
+"\n"
+"                            Благодійний Фонд «Відбудуємо нашу Україну» "
+"(Rebuild Our Ukraine, REUA) — український фонд,\n"
+"                            заснований у\n"
+"                            травні 2022 року для підтримки відновлення та "
+"розвитку громад України.\n"
+"                        "
+msgstr ""
+"\n"
+"            Rebuild Our Ukraine (REUA) is a Ukrainian charitable foundation "
+"established in May 2022 to support the recovery and development of "
+"communities across Ukraine.\n"
+"        "
+
+#: .\reua\templates\2026\index\about_new.html:38
+msgid ""
+"\n"
+"                        Фонд працює над розвитком децентралізованого "
+"водопостачання, підтримує критично важливі об’єкти\n"
+"                        та\n"
+"                        допомагає громадам залучати фінансування для "
+"вирішення нагальних інфраструктурних потреб.\n"
+"                    "
+msgstr ""
+"\n"
+"The Foundation works to expand decentralised water supply, supports critical "
+"infrastructure facilities, and helps communities secure funding to address "
+"pressing infrastructure needs.        "
+
+#: .\reua\templates\2026\index\about_new.html:45
+msgid ""
+"\n"
+"                        У своїй роботі REUA об’єднує зусилля міжнародних "
+"донорів, державних інституцій, бізнесу та\n"
+"                        місцевих\n"
+"                        громад, щоб перетворювати наявні ресурси й "
+"експертизу на практичні рішення.\n"
+"                    "
+msgstr ""
+"\n"
+"REUA brings together international donors, public institutions, businesses, "
+"and local communities, combining their resources and expertise to turn needs "
+"into practical solutions.        "
+
+#: .\reua\templates\2026\index\about_new.html:65
+msgid ""
+"\n"
+"                            &laquo;Сприяти відновленню та розвитку України, "
+"поєднуючи потреби громад із можливостями\n"
+"                            партнерів,\n"
+"                            експертизою та фінансовими ресурсами&raquo;\n"
+"                        "
+msgstr ""
+"\n"
+"To contribute to Ukraine’s recovery and development by connecting community "
+"needs with the expertise, resources, and opportunities of partners.        "
+
+#: .\reua\templates\2026\index\about_new.html:73
+msgid ""
+"\n"
+"                        Ми переконані, що ефективне відновлення починається "
+"з розуміння реальних потреб людей і потребує\n"
+"                        фахового підходу, відповідального планування та "
+"співпраці між різними секторами.\n"
+"                    "
+msgstr ""
+"\n"
+"We believe effective recovery begins with an understanding of people’s "
+"actual needs and requires professional expertise, responsible planning, and "
+"cooperation across sectors.        "
+
+#: .\reua\templates\2026\index\about_new.html:92
+msgid ""
+"\n"
+"                            ReH₂O — національна програма розвитку "
+"децентралізованої мережі постачання питної води в\n"
+"                            Україні.\n"
+"                        "
+msgstr ""
+"\n"
+"ReH₂O is a national program aimed at developing a decentralised drinking "
+"water supply network across Ukraine.        "
+
+#: .\reua\templates\2026\index\about_new.html:98
+msgid ""
+"\n"
+"                            Фонд розвиває мережу модульних станцій очищення "
+"води в медичних закладах і територіальних\n"
+"                            громадах.\n"
+"                            Вони\n"
+"                            забезпечують локальний доступ до безпечної "
+"питної води та доповнюють централізовані системи\n"
+"                            водопостачання, зокрема там, де їхня робота може "
+"бути порушена.\n"
+"                        "
+msgstr ""
+"\n"
+"The Foundation is expanding a network of modular water treatment plants at "
+"healthcare facilities and in local communities. These plants provide local "
+"access to safe drinking water and complement centralised water supply "
+"systems, particularly in areas where their operation may be "
+"disrupted.        "
+
+#: .\reua\templates\2026\index\about_new.html:110
+msgid ""
+"\n"
+"                            REUA реалізує проєкти, що допомагають "
+"забезпечувати безперебійну роботу важливих для громад\n"
+"                            об’єктів.\n"
+"                        "
+msgstr ""
+"\n"
+"REUA implements projects that help ensure the continuous operation of "
+"facilities essential to local communities.        "
+
+#: .\reua\templates\2026\index\about_new.html:116
+msgid ""
+"\n"
+"                            Один із напрямів — теплопостачання. Зокрема, "
+"фонд реалізував проєкт із передачі\n"
+"                            блочно-модульної\n"
+"                            котельні потужністю 2,8 МВт для потреб «Центру "
+"інноваційних технологій охорони здоров’я».\n"
+"                        "
+msgstr ""
+"\n"
+"One of the areas of focus is heat supply. In particular, the Foundation "
+"implemented a project to provide a 2.8 MW modular boiler house for the "
+"Centre for Innovative Healthcare Technologies.        "
+
+#: .\reua\templates\2026\index\about_new.html:126
+msgid ""
+"\n"
+"                            Фонд допомагає громадам знаходити фінансові "
+"можливості для реалізації інфраструктурних\n"
+"                            проєктів,\n"
+"                            які\n"
+"                            складно профінансувати власними силами.\n"
+"                        "
+msgstr ""
+"\n"
+"The Foundation helps communities identify funding opportunities for "
+"infrastructure projects that they may not be able to finance "
+"independently.        "
+
+#: .\reua\templates\2026\index\about_new.html:134
+msgid ""
+"\n"
+"                            REUA сприяє визначенню потенційних джерел "
+"фінансування, пошуку міжнародних донорів та\n"
+"                            інвесторів\n"
+"                            і\n"
+"                            налагодженню партнерств для залучення "
+"міжнародних ресурсів і приватного капіталу.\n"
+"                        "
+msgstr ""
+"\n"
+"REUA helps identify potential funding sources, connect with international "
+"donors and investors, and establish partnerships to mobilise international "
+"funding and private investment.        "
+
+#: .\reua\templates\2026\index\about_new.html:168
+msgid ""
+"\n"
+"                            Олег Кленін — засновник і президент благодійного "
+"фонду «Відбудуємо нашу Україну», доктор\n"
+"                            економічних\n"
+"                            наук,\n"
+"                            професор.\n"
+"                        "
+msgstr ""
+"\n"
+"Oleg Klenin is the founder and president of Rebuild Our Ukraine, holding a "
+"Doctor of Economics degree and the title of Professor.        "
+
+#: .\reua\templates\2026\index\about_new.html:176
+msgid ""
+"\n"
+"                            Має понад 30 років професійного досвіду в "
+"управлінні підприємствами та реалізації проєктів у\n"
+"                            промисловості,\n"
+"                            машинобудуванні, будівництві й енергетиці. Його "
+"досвід охоплює модернізацію виробничих\n"
+"                            потужностей,\n"
+"                            управління інвестиційними проєктами, розвиток "
+"систем водопостачання та водопідготовки, а\n"
+"                            також\n"
+"                            упровадження\n"
+"                            рішень з енергоефективності.\n"
+"                        "
+msgstr ""
+"\n"
+"He has over 30 years of professional experience in business management and "
+"project delivery across the industrial, mechanical engineering, "
+"construction, and energy sectors. His expertise includes the modernisation "
+"of production facilities, investment project management, the development of "
+"water supply and treatment systems, and the implementation of energy "
+"efficiency solutions.        "
+
+#: .\reua\templates\2026\index\about_new.html:188
+msgid ""
+"\n"
+"                            Після початку повномасштабного вторгнення "
+"заснував REUA, щоб спрямувати свій професійний\n"
+"                            досвід на\n"
+"                            підтримку\n"
+"                            українських громад.\n"
+"                        "
+msgstr ""
+"\n"
+"Following Russia’s full-scale invasion of Ukraine, he founded REUA to put "
+"his professional experience to work in support of Ukrainian "
+"communities.        "
+
+#: .\reua\templates\2026\index\about_new.html:228
+#: .\reua\templates\2026\std\message_modal.html:4
+#: .\reua\templates\2026\std\message_modal.html:17
+msgid "Закрити"
+msgstr "Close"
 
 #: .\reua\templates\2026\index\index.html:10
 #: .\reua\templates\index\index.html:7 .\reua\templates\index\new_index.html:7
@@ -1137,7 +1366,7 @@ msgstr "Remote monitoring"
 msgid "Усі новини"
 msgstr "All news"
 
-#: .\reua\templates\2026\index\index.html:219
+#: .\reua\templates\2026\index\index.html:220
 msgid ""
 "\n"
 "                        Партнери<br>водної стійкості<br>України\n"
@@ -1147,12 +1376,12 @@ msgstr ""
 "                        Partners <br>in Ukraine’s <br>Water Resilience\n"
 "                    "
 
-#: .\reua\templates\2026\index\index.html:231
-#: .\reua\templates\2026\index\index.html:242
+#: .\reua\templates\2026\index\index.html:232
+#: .\reua\templates\2026\index\index.html:243
 msgid "Сайт партнера ↗"
 msgstr "Partner website ↗"
 
-#: .\reua\templates\2026\index\index.html:273
+#: .\reua\templates\2026\index\index.html:274
 msgid ""
 "\n"
 "                    <span class=\"plate\">Кожні 3 долари</span>\n"
@@ -1166,7 +1395,7 @@ msgstr ""
 "access to safe drinking water for 15 years</span>\n"
 "                "
 
-#: .\reua\templates\2026\index\index.html:279
+#: .\reua\templates\2026\index\index.html:280
 msgid ""
 "\n"
 "                    Інвестиція у водну стійкість — це не разова допомога. Це "
@@ -1657,7 +1886,7 @@ msgstr "Data from all plants are consolidated into a single monitoring system"
 
 #: .\reua\templates\2026\std\feedback_form.html:4
 #: .\reua\templates\2026\std\footer.html:29
-#: .\reua\templates\2026\std\menu.html:74
+#: .\reua\templates\2026\std\menu.html:80
 msgid "Напишіть нам"
 msgstr "Contact us"
 
@@ -1685,19 +1914,14 @@ msgstr "Menu"
 msgid "Документи"
 msgstr "Documents"
 
-#: .\reua\templates\2026\std\footer.html:23 .\reua\views\general.py:194
-#: .\reua\views\general.py:195
+#: .\reua\templates\2026\std\footer.html:23 .\reua\views\general.py:195
+#: .\reua\views\general.py:196
 msgid "Контакти"
 msgstr "Contact Us"
 
 #: .\reua\templates\2026\std\footer.html:36
 msgid "БФ «Відбудуємо нашу Україну»"
 msgstr "Rebuild Our Ukraine Charitable Foundation"
-
-#: .\reua\templates\2026\std\message_modal.html:4
-#: .\reua\templates\2026\std\message_modal.html:17
-msgid "Закрити"
-msgstr "Close"
 
 #: .\reua\templates\2026\std\message_modal.html:15
 msgid "Дякуємо!"
@@ -1909,9 +2133,14 @@ msgstr "We will contact you within the next 24 hours."
 msgid "Всі новини"
 msgstr "All news"
 
-#: .\reua\templates\news\news-base.html:42
+#: .\reua\templates\news\news-base.html:54
 msgid "Останні новини"
 msgstr "Latest news"
+
+#: .\reua\templates\news\project-item.html:31
+#: .\reua\templates\projects\water-project.html:62
+msgid "Статус:"
+msgstr "Status:"
 
 #: .\reua\templates\pages\about.html:14
 #, fuzzy
@@ -2396,9 +2625,9 @@ msgstr "persons"
 msgid "Презентація"
 msgstr "Presentation"
 
-#: .\reua\templates\pages\water.html:180 .\reua\views\projects.py:14
+#: .\reua\templates\pages\water.html:180 .\reua\views\news.py:72
+#: .\reua\views\news.py:75 .\reua\views\news.py:85 .\reua\views\projects.py:14
 #: .\reua\views\projects.py:15 .\reua\views\projects.py:25
-#: .\reua\views\projects.py:40
 msgid "Актуальні проєкти"
 msgstr "Actual projects"
 
@@ -2599,14 +2828,10 @@ msgid "Зібрано: "
 msgstr "Collected"
 
 #: .\reua\templates\projects\common-list.html:50
-#: .\reua\templates\std\menu.html:35 .\reua\views\general.py:215
-#: .\reua\views\general.py:257
+#: .\reua\templates\std\menu.html:35 .\reua\views\general.py:216
+#: .\reua\views\general.py:258
 msgid "Зробити внесок"
 msgstr "Donate"
-
-#: .\reua\templates\projects\water-project.html:62
-msgid "Статус:"
-msgstr "Status:"
 
 #: .\reua\templates\std\cokies_toast.html:7
 msgid ""
@@ -2676,17 +2901,17 @@ msgstr "Message received"
 msgid "Хто ми?"
 msgstr "Who are we?"
 
-#: .\reua\views\general.py:145 .\reua\views\general.py:146
-#: .\reua\views\general.py:170 .\reua\views\general.py:171
-#: .\reua\views\general.py:238
+#: .\reua\views\general.py:146 .\reua\views\general.py:147
+#: .\reua\views\general.py:171 .\reua\views\general.py:172
+#: .\reua\views\general.py:239
 msgid "Питна вода"
 msgstr "Water"
 
-#: .\reua\views\general.py:188 .\reua\views\general.py:189
+#: .\reua\views\general.py:189 .\reua\views\general.py:190
 msgid "Маріупольський Квартал"
 msgstr "Mariupol Quarter"
 
-#: .\reua\views\general.py:221
+#: .\reua\views\general.py:222
 msgid ""
 "Дякуємо, що ви готові підтримати наш проект з чистої води для мешканців "
 "України!"
@@ -2694,7 +2919,7 @@ msgstr ""
 "Thank you for being ready to support our clean water project for the "
 "residents of Ukraine!"
 
-#: .\reua\views\general.py:263
+#: .\reua\views\general.py:264
 msgid ""
 "Дякуємо, що ви готові підтримати наш проект з відбудови житла для мешканців "
 "України!"
@@ -2702,7 +2927,7 @@ msgstr ""
 "Thank you for being ready to support our project to rebuild housing for "
 "residents of Ukraine!"
 
-#: .\reua\views\general.py:279
+#: .\reua\views\general.py:280
 msgid "Відбудова"
 msgstr "Rebuilding"
 
@@ -2715,7 +2940,7 @@ msgstr "Investment program"
 msgid "Додано компанію до групи інвестицій"
 msgstr "Added the company to the investment group"
 
-#: .\reua\views\news.py:16 .\reua\views\news.py:17 .\reua\views\news.py:47
+#: .\reua\views\news.py:25 .\reua\views\news.py:26 .\reua\views\news.py:54
 msgid "Прес-центр"
 msgstr "Press"
 
@@ -2730,6 +2955,21 @@ msgid ""
 msgstr ""
 "The platform works to collect funds to solve the priority humanitarian tasks "
 "of internally displaced persons from Mariupol and Ukraine as a whole."
+
+#~ msgid "Коди"
+#~ msgstr "Codes"
+
+#~ msgid "Призначення ReH₂O"
+#~ msgstr "\"ReH₂O\" assignment"
+
+#~ msgid "Призначення ReCity"
+#~ msgstr "ReCity assignment"
+
+#~ msgid "Код додавання компанії в групу компаній"
+#~ msgstr "Code for adding a company to a group of companies"
+
+#~ msgid "Код додавання компанії в інвестиції"
+#~ msgstr "The code for adding the company to the investment"
 
 #~ msgid "Ми у соцмережах"
 #~ msgstr "We are on social networks"

@@ -4228,6 +4228,12 @@ Side menu
   margin-bottom: 20px;
 }
 
+.staffs {
+  padding: 10px 0;
+}
+.staffs h2 {
+  margin-bottom: 20px;
+}
 .staffs ul {
   display: flex;
   flex-direction: row;
@@ -4301,6 +4307,9 @@ Side menu
   }
   .chef .row .biography {
     padding: 0 40px;
+  }
+  .staffs {
+    padding: 40px 0;
   }
   .staffs ul li {
     width: 24%;
