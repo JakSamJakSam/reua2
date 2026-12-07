@@ -20,23 +20,13 @@
                     </span>
                     <b>96 000 $</b>
                 </div>
-                {#                <video class="cont" autoplay muted loop#}
-                {#                       playsinline aria-label="Анімація станції ReH₂O" preload="auto">#}
-                <video
-                        controls
-                        playsinline
-                        preload="metadata"
-                        style="width: 100%; background: red;"
-                >
-                    <source
-                            src="{% static "reua/video/test_alpha.mov" %}"
-                            type="video/quicktime"
-                    >
-                    <source
-                            src="{% static "reua/video/intro_v2.webm" %}"
-                            type="video/webm"
-                    >
-                </video>
+                <div class="cont video">
+                    <video id="introVideo" class="acont" src="{% static "reua/video/intro_v2_packed.mp4" %}" autoplay
+                           muted loop
+                           playsinline aria-label="Анімація станції ReH₂O" preload="auto">
+                    </video>
+                    <canvas id="introCanvas"></canvas>
+                </div>
                 <div class="r-text">
                     <h1 class="rv" style="--d:.25s">
                         {% trans "Мобільні станції очищення води ReH₂O" %}
@@ -617,11 +607,14 @@
                 <div class="eyebrow">{% trans "Будова станції" %}</div>
                 <h2 class="h2">{% trans "3D-візуалізація внутрішнього розташування обладнання" %}</h2>
             </div>
-            <div class="img rv" id="img3d" style="--d:.15s">
-                <video src="{% static "reua/video/technical_characteristics.webm" %}" autoplay muted loop
-                       playsinline aria-label="3D-візуалізація обладнання всередині станції ReH₂O">
+            <div class="img rv video" id="img3d" style="--d:.15s">
+                <video src="{% static "reua/video/technical_packed.mp4" %}" autoplay muted loop
+                       playsinline aria-label="3D-візуалізація обладнання всередині станції ReH₂O"
+                       id="technicalVideo"
+                >
 
                 </video>
+                 <canvas id="technicalCanvas"></canvas>
             </div>
         </div>
     </section>
@@ -1191,4 +1184,9 @@
             </div>
         </div>
     </section>
+{% endblock %}
+
+{% block scripts %}
+    {{ block.super }}
+    <script src="{% static "reua/js/2026/video.js" %}"></script>
 {% endblock %}

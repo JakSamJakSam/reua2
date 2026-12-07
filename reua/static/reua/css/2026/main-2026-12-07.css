@@ -2520,6 +2520,18 @@ Side menu
   transition: transform 1.4s var(--ease) 0.3s, opacity 1.2s var(--ease) 0.3s;
   width: 100%;
 }
+.water-hero .above .cont #introVideo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.water-hero .above .cont #introCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
 .loaded .water-hero .above .cont {
   transform: none;
   opacity: 1;
@@ -3057,6 +3069,18 @@ Side menu
   max-width: 1080px;
   display: block;
   margin: 0 auto;
+}
+.three .img #technicalVideo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.three .img #technicalCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 /* ---------- 04 Характеристики ---------- */
@@ -4316,4 +4340,4 @@ Side menu
   }
 }
 
-/*# sourceMappingURL=main-2026-11-30.css.map */
+/*# sourceMappingURL=main-2026-12-07.css.map */
