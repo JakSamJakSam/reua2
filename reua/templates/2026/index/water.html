@@ -20,15 +20,21 @@
                     </span>
                     <b>96 000 $</b>
                 </div>
-                <video class="cont" autoplay muted loop
-                       playsinline aria-label="Анімація станції ReH₂O" preload="auto">
+                {#                <video class="cont" autoplay muted loop#}
+                {#                       playsinline aria-label="Анімація станції ReH₂O" preload="auto">#}
+                <video
+                        controls
+                        playsinline
+                        preload="metadata"
+                        style="width: 100%; background: red;"
+                >
                     <source
                             src="{% static "reua/video/test_alpha.mov" %}"
                             type="video/quicktime"
                     >
-                      <source
-                        src="{% static "reua/video/intro_v2.webm" %}"
-                        type="video/webm"
+                    <source
+                            src="{% static "reua/video/intro_v2.webm" %}"
+                            type="video/webm"
                     >
                 </video>
                 <div class="r-text">
