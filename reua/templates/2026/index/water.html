@@ -20,16 +20,21 @@
                     </span>
                     <b>96 000 $</b>
                 </div>
-                <video class="cont" src="{% static "reua/video/intro_v2.webm" %}" autoplay muted loop
-                       playsinline aria-label="Анімація станції ReH₂O"></video>
+                <video class="cont" autoplay muted loop
+                       playsinline aria-label="Анімація станції ReH₂O" preload="auto" disablepictureinpicture>
+                    <source
+                            src="{% static "reua/video/intro_v2.webm" %}"
+                            type="video/webm"
+                    >
+                </video>
                 <div class="r-text">
                     <h1 class="rv" style="--d:.25s">
                         {% trans "Мобільні станції очищення води ReH₂O" %}
                     </h1>
                     <p class="lead rv" style="--d:.4s">
                         {% blocktrans %}
-                        надійне рішення для громад, лікарень та критичної інфраструктури
-                        в умовах війни та надзвичайних ситуацій
+                            надійне рішення для громад, лікарень та критичної інфраструктури
+                            в умовах війни та надзвичайних ситуацій
                         {% endblocktrans %}
                     </p>
                 </div>
@@ -69,7 +74,7 @@
                 <div class="pill rv" style="--d:.15s">
                     <span>
                         {% blocktrans %}
-                        Стабільний потік <em>до 5 м³/год</em>
+                            Стабільний потік <em>до 5 м³/год</em>
                         {% endblocktrans %}
                     </span>
                     <i class="sep"></i>
@@ -81,7 +86,7 @@
                     <div class="hd">
                         <div>
                             {% blocktrans %}
-                            Механічна очистка<big>6 м³/год</big>
+                                Механічна очистка<big>6 м³/год</big>
                             {% endblocktrans %}
                         </div>
                     </div>
@@ -391,7 +396,7 @@
                     <div class="hd">
                         <div>
                             {% blocktrans %}
-                            Мембранна обробка<big>2 м³/год</big>
+                                Мембранна обробка<big>2 м³/год</big>
                             {% endblocktrans %}
                         </div>
                     </div>
@@ -625,8 +630,8 @@
                     </svg>
                     <div>
                         <small>{% trans "Продуктивність (макс.)" %}</small>
-                            <b>{% trans "до 100 000 л/добу" %}</b>
-                                <i>{% trans "до 100 м³/добу" %}</i>
+                        <b>{% trans "до 100 000 л/добу" %}</b>
+                        <i>{% trans "до 100 м³/добу" %}</i>
                     </div>
                 </div>
                 <div class="row rv" style="--d:0.18s">
@@ -635,10 +640,10 @@
                     </svg>
                     <div>
                         <small>{% trans "Пікова потужність" %}</small>
-                            <b>
-                                {% trans "5 кВт — літо" %}<br>
-                                {% trans "7 кВт — зима" %}
-                            </b>
+                        <b>
+                            {% trans "5 кВт — літо" %}<br>
+                            {% trans "7 кВт — зима" %}
+                        </b>
                     </div>
                 </div>
                 <div class="row rv" style="--d:0.26s">
@@ -647,8 +652,8 @@
                     </svg>
                     <div>
                         <small>{% trans "Кількість людей" %}</small>
-                            <b>{% trans "до 30 000 осіб/добу" %}</b>
-                                <i>{% trans "3 л на людину" %}</i>
+                        <b>{% trans "до 30 000 осіб/добу" %}</b>
+                        <i>{% trans "3 л на людину" %}</i>
                     </div>
                 </div>
                 <div class="row rv" style="--d:0.34s">
@@ -657,7 +662,7 @@
                     </svg>
                     <div>
                         <small>{% trans "Термін служби" %}</small>
-                            <b>{% trans "до 15 років" %}</b>
+                        <b>{% trans "до 15 років" %}</b>
                     </div>
                 </div>
                 <div class="row rv" style="--d:0.42s">
@@ -666,11 +671,11 @@
                     </svg>
                     <div>
                         <small>{% trans "Технологія очистки" %}</small>
-                            <b>
-                                {% trans "стабільний потік" %}<br>
-                                {% trans "до 5 м³/год" %}
-                            </b>
-                            <i> {% trans "механічна до 6м³/год, мембранна до 2 м³/год з підніманням" %}</i>
+                        <b>
+                            {% trans "стабільний потік" %}<br>
+                            {% trans "до 5 м³/год" %}
+                        </b>
+                        <i> {% trans "механічна до 6м³/год, мембранна до 2 м³/год з підніманням" %}</i>
                     </div>
                 </div>
                 <div class="row rv" style="--d:0.50s">
@@ -679,7 +684,7 @@
                     </svg>
                     <div>
                         <small>{% trans "Маса при транспортуванні" %}</small>
-                            <b>3 {% trans "т" %}</b></div>
+                        <b>3 {% trans "т" %}</b></div>
                 </div>
                 <div class="row rv" style="--d:0.58s">
                     <svg viewBox="0 0 20 20">
@@ -687,7 +692,7 @@
                     </svg>
                     <div>
                         <small>{% trans "Електроживлення" %}</small>
-                            <b>{% trans "220 В, 50 Гц" %}</b></div>
+                        <b>{% trans "220 В, 50 Гц" %}</b></div>
                 </div>
                 <div class="row rv" style="--d:0.66s">
                     <svg viewBox="0 0 20 20">
@@ -695,7 +700,7 @@
                     </svg>
                     <div>
                         <small>{% trans "Маса в робочому стані (з водою)" %}</small>
-                            <b>10 {% trans "т" %}</b></div>
+                        <b>10 {% trans "т" %}</b></div>
                 </div>
             </div>
         </div>
@@ -789,8 +794,8 @@
                             </svg>
                             <div>
                                 <small>{% trans "Подача вихідної води" %}</small>
-                                    <b>Ø&nbsp;40&nbsp;{% trans "мм" %}</b>
-                                        <span>{% trans "поліетилен" %}</span>
+                                <b>Ø&nbsp;40&nbsp;{% trans "мм" %}</b>
+                                <span>{% trans "поліетилен" %}</span>
                             </div>
                         </div>
                         <div>
@@ -847,8 +852,8 @@
                             </svg>
                             <div>
                                 <small>{% trans "Скид у каналізацію" %}</small>
-                                    <b>Ø&nbsp;110&nbsp;{% trans "мм" %}</b>
-                                    <span>{% trans "ПВХ, через гідрозатвор" %}</span>
+                                <b>Ø&nbsp;110&nbsp;{% trans "мм" %}</b>
+                                <span>{% trans "ПВХ, через гідрозатвор" %}</span>
                             </div>
                         </div>
                     </div>
@@ -932,7 +937,7 @@
                                 <div class="kpi on"><i></i>
                                     <div>
                                         <small>{% trans "Робота станції" %}</small>
-                                            <b>{% trans "Онлайн" %}</b>
+                                        <b>{% trans "Онлайн" %}</b>
                                     </div>
                                 </div>
                                 <div class="kpi pr">
@@ -1014,7 +1019,7 @@
                         </svg>
                         <p>
                             {% blocktrans %}
-                            Станція<br>працює<br><em>Онлайн</em>
+                                Станція<br>працює<br><em>Онлайн</em>
                             {% endblocktrans %}
                         </p>
                         <div class="bars">
@@ -1095,8 +1100,8 @@
                 <h2 class="h2">{% trans "Єдина система в Україні" %}</h2></div>
             <p class="lead2 rv" style="--d:.12s">
                 {% blocktrans %}
-                Національна цифрова карта всіх станцій ReH₂O забезпечує єдиний
-                контроль якості води, продуктивності та статусу станцій у реальному часі по всій Україні.
+                    Національна цифрова карта всіх станцій ReH₂O забезпечує єдиний
+                    контроль якості води, продуктивності та статусу станцій у реальному часі по всій Україні.
                 {% endblocktrans %}
             </p>
             <div class="sysmap" id="sysmap">
@@ -1166,7 +1171,7 @@
                     <div>
                         <h4>
                             {% blocktrans %}
-                            Центр моніторингу<span>Київ</span>
+                                Центр моніторингу<span>Київ</span>
                             {% endblocktrans %}
                         </h4>
                         <p>{% trans "Дані з усіх станцій сходяться в одну систему" %}</p>
