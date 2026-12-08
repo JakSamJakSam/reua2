@@ -9,7 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const gl = canvas.getContext('webgl', {
       alpha: true,
       premultipliedAlpha: false,
-      antialias: true
+      antialias: true,
+      preserveDrawingBuffer: false
     });
 
     if (!gl) {
@@ -36,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
         varying vec2 v_texCoord;
 
         void main() {
-            // Левая половина видео — изображение
+            // Левая половина — изображение
             vec4 color = texture2D(
                 u_video,
                 vec2(v_texCoord.x * 0.5, v_texCoord.y)
@@ -54,6 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function createShader(type, source) {
       const shader = gl.createShader(type);
+
       gl.shaderSource(shader, source);
       gl.compileShader(shader);
 
@@ -91,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gl.useProgram(program);
 
-    // Полноэкранный прямоугольник
+    // Геометрия с правильной ориентацией видео
     const vertices = new Float32Array([
       -1, -1, 0, 0,
       1, -1, 1, 0,
@@ -100,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ]);
 
     const buffer = gl.createBuffer();
+
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
     gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
 
@@ -123,18 +126,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Текстура видео
     const texture = gl.createTexture();
+
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, texture);
 
     gl.texParameteri(
       gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE
     );
+
     gl.texParameteri(
       gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE
     );
+
     gl.texParameteri(
       gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR
     );
+
     gl.texParameteri(
       gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR
     );
@@ -145,15 +152,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
     gl.clearColor(0, 0, 0, 0);
 
+    let textureReady = false;
+    let contextLost = false;
+    let animationFrame = null;
+
+    // Размеры canvas по пропорциям исходного видео
     function resizeCanvas() {
+      if (!video.videoWidth || !video.videoHeight) return;
+
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      // Размеры исходного изображения (левая половина packed-видео)
+
       const videoWidth = video.videoWidth / 2;
       const videoHeight = video.videoHeight;
 
-      // Масштабируем под ширину контейнера, сохраняя пропорции видео
       const displayWidth = canvas.clientWidth;
-      const displayHeight = displayWidth * videoHeight / videoWidth;
+
+      if (!displayWidth) return;
+
+      const displayHeight =
+        displayWidth * videoHeight / videoWidth;
 
       canvas.style.height = `${displayHeight}px`;
 
@@ -168,40 +185,116 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
+    // Выделяем память текстуры один раз
+    function initializeTexture() {
+      if (!video.videoWidth || !video.videoHeight) return;
+
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+
+      gl.texImage2D(
+        gl.TEXTURE_2D,
+        0,
+        gl.RGBA,
+        video.videoWidth,
+        video.videoHeight,
+        0,
+        gl.RGBA,
+        gl.UNSIGNED_BYTE,
+        null
+      );
+
+      textureReady = false;
+    }
+
+    // Отрисовка
     function render() {
+      if (contextLost) return;
+
       resizeCanvas();
 
       if (video.readyState >= video.HAVE_CURRENT_DATA) {
         gl.bindTexture(gl.TEXTURE_2D, texture);
-        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
 
         try {
-          gl.texImage2D(
+          gl.texSubImage2D(
             gl.TEXTURE_2D,
             0,
-            gl.RGBA,
+            0,
+            0,
             gl.RGBA,
             gl.UNSIGNED_BYTE,
             video
           );
 
-          gl.clear(gl.COLOR_BUFFER_BIT);
-          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          textureReady = true;
+
         } catch (error) {
-          console.error('Ошибка обновления текстуры:', error);
+          // При ошибке оставляем предыдущий кадр
+          console.warn(
+            'Не удалось обновить текстуру:',
+            error
+          );
         }
       }
 
-      requestAnimationFrame(render);
+      if (textureReady) {
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+
+      animationFrame = requestAnimationFrame(render);
     }
 
+    // Видео готово к декодированию
+    video.addEventListener('loadedmetadata', () => {
+      initializeTexture();
+      resizeCanvas();
+    });
+
     video.addEventListener('loadeddata', () => {
+      initializeTexture();
+
       video.play().catch(error => {
-        console.warn('Автовоспроизведение не запущено:', error);
+        console.warn('Ошибка запуска видео:', error);
       });
     });
 
-    video.play().catch(() => {
+    // Изменение размеров окна
+    window.addEventListener('resize', resizeCanvas);
+
+    // Потеря WebGL-контекста
+    canvas.addEventListener('webglcontextlost', event => {
+      event.preventDefault();
+
+      contextLost = true;
+      textureReady = false;
+
+      if (animationFrame !== null) {
+        cancelAnimationFrame(animationFrame);
+      }
+
+      console.warn('WebGL context lost');
+    });
+
+    // Восстановление WebGL-контекста
+    canvas.addEventListener('webglcontextrestored', () => {
+      contextLost = false;
+
+      initializeTexture();
+      resizeCanvas();
+
+      video.play().catch(() => {
+      });
+
+      render();
+
+      console.log('WebGL context restored');
+    });
+
+    // Запуск
+    video.play().catch(error => {
+      console.warn('Автовоспроизведение не запущено:', error);
     });
 
     requestAnimationFrame(render);
