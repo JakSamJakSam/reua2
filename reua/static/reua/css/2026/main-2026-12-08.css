@@ -203,7 +203,7 @@ a.disabled {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -428,6 +428,9 @@ a.disabled {
   }
   .side-t {
     font-size: 16px;
+  }
+  .eyebrow {
+    font-size: 13px;
   }
   .footer .fgrid {
     grid-template-columns: 1.25fr 1fr 1.1fr 1.1fr 1fr;
@@ -1608,7 +1611,7 @@ Side menu
   color: var(--blue);
 }
 .hero .panel h2 {
-  font-size: 20px;
+  font-size: 28px;
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.015em;
