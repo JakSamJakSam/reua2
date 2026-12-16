@@ -1,0 +1,309 @@
+{% extends "reua_base_2026.html" %}
+{% load l10n %}
+{% load thumbnail %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}
+    {% trans "Інфраструктурний проєкту Здолбунові" %}
+{% endblock %}
+
+{% block body %}
+    {{ block.super }}
+    <section class="zdolbuniv-hero">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h1>{% trans "Інфраструктурний проєкту Здолбунові" %}</h1>
+                </div>
+            </div>
+            <div class="zdolbuniv-hero-row">
+                <div class="rv lead" style="--d:.15s">
+                    <p>
+                        {% blocktrans %}
+                            Здолбунівська громада готує проєкт будівництва сучасних каналізаційних очисних споруд. Новий
+                            комплекс дасть змогу очищувати стічні води безпосередньо на території громади, створивши
+                            необхідну інфраструктуру для її подальшого розвитку та захисту довкілля.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            <div class="why">
+                <div class="c1">
+                    {% trans "Чому громаді потрібні власні очисні споруди" %}
+                </div>
+                <div class="c2">
+                    <p>
+                        {% blocktrans %}
+                            Наразі в Здолбунівській міській територіальній громаді
+                            <b>відсутні каналізаційні очисні споруди</b>.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="small">
+                        {% blocktrans %}
+                            Будівництво власного комплексу очисних споруд дасть змогу КП «Здолбунівводоканал» проводити
+                            очищення стічних вод <b>безпосередньо у м. Здолбунів</b>. Це важливо не лише для розвитку
+                            комунального господарства, а й для захисту місцевих водойм.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="zdolbuniv-indficators">
+        <div class="wrap">
+            <div class="zdolbuniv-indficators-row">
+                <div class="c-short">
+                    <h5>{% trans "363,5 млн грн" %}</h5>
+                    <span class="desc">
+                        {% trans "Орієнтовна вартість проєкту" %}
+                    </span>
+                </div>
+                <div class="c-short">
+                    <h5>{% trans "36 місяців" %}</h5>
+                    <span class="desc">
+                        {% trans "Планова тривалість реалізації" %}
+                    </span>
+                </div>
+                <div class="c-short">
+                    <h5>{% trans "Інвестиційне ТЕО" %}</h5>
+                    <span class="desc">
+                        {% trans "Поточний статус проєкту в DREAM" %}
+                    </span>
+                </div>
+                <div class="c-full">
+                    <div class="c">
+                        {% trans "Проєкт включено до Єдиного проєктного портфеля Здолбунівської громади." %}
+                    </div>
+                    <div class="b">
+                        <a href="#" class="btn btn-y">
+                            {% trans "Відкрити картку проєкту в DREAM" %}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="zdolbuniv-tech">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Технологічна схема процесу" %}</h2>
+                    <p class="lead rv in" style="--d:.12s">
+                        {% blocktrans %}
+                            Каналізаційні очисні споруди з мембранним модулем (MBR)
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            {% get_current_language as cur_lg %}
+            {% if cur_lg == 'en' %}
+                <img src="{% static "reua/img/2026/zdolbuniv/tech_proc_en.svg" %}"
+                     alt="{% trans "Технологічна схема процесу" %}" class="tech"/>
+            {% else %}
+                <img src="{% static "reua/img/2026/zdolbuniv/tech_proc_uk.svg" %}"
+                     alt="{% trans "Технологічна схема процесу" %}" class="tech"/>
+            {% endif %}
+            <img src="{% static "reua/img/2026/zdolbuniv/steps.svg" %}" alt="{% trans "Шаги очищення" %}"
+                 class="steps"/>
+            <p>
+                {% blocktrans %}
+                    Від мембранного модуля (MBR): рециркуляція активного мулу та відведення надлишкового мулу.
+                {% endblocktrans %}
+            </p>
+            <h3>
+                {% trans "Переваги MBR-технології" %}
+            </h3>
+            <ul>
+                <li>
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}">
+                    Висока якість очищення
+                </li>
+                <li>
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}">
+                    Компактність
+                </li>
+                <li>
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}">
+                    Можливість повторного використання води
+                </li>
+                <li>
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}">
+                    Стабільна робота при змінному навантаженні
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="zdolbuniv-cowork">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Спільна робота громади та REUA" %}</h2>
+                </div>
+                <div class="rv">
+                    <p class="lead in" style="--d:.12s">
+                        {% blocktrans %}
+                            Щоб підготувати проєкт і знайти партнерів для його фінансування, Здолбунівська міська рада
+                            об'єднала зусилля з благодійним фондом «Відбудуємо нашу Україну». Співпрацю сторони
+                            <b>закріпили меморандумом</b>.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            <p class="border-left-y">
+                {% blocktrans %}
+                    Міська рада представляє інтереси громади та визначає потреби, а REUA допомагає підготувати
+                    проєкт до розгляду міжнародними партнерами й опрацьовує можливості його фінансування.
+                {% endblocktrans %}
+            </p>
+            <ul class="variants">
+                <li>
+                    <img src="{% static "reua/img/2026/zdolbuniv/zd_logo.svg" %}"
+                         alt="{% trans "Здолбунівська міська рада" %}">
+                    <h5>{% trans "Здолбунівська міська рада" %}</h5>
+                    <p>
+                        {% blocktrans %}
+                            Представляє інтереси громади, визначає потреби та погоджує подальші кроки щодо проєкту.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li>
+                    <img src="{% static "reua/img/2026/logo/reua-logo-light.svg" %}" alt="REUA">
+                    <h5>{% trans "Благодійний фонд REUA" %}</h5>
+                    <p>
+                        {% blocktrans %}
+                            Готує проєктні матеріали для потенційних донорів, представляє проєкт міжнародним
+                            партнерам і координує переговори щодо фінансування.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="desc">
+                        {% blocktrans %}
+                            Фонд працює безоплатно та не бере фінансових зобов’язань від імені міської ради.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+            </ul>
+            <a href='#' class="btn btn-y">
+                {% trans "Переглянути меморандум" %}
+            </a>
+        </div>
+    </section>
+    <section class="zdolbuniv-how-help">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Як REUA допомагає залучити фінансування" %}</h2>
+                </div>
+                <div class="rv">
+                    <p class="lead in" style="--d:.12s">
+                        {% blocktrans %}
+                            Будівництво очисних споруд потребує значних інвестицій. Тому важлива частина роботи REUA –
+                            допомогти громаді представити проєкт міжнародним донорам і фінансовим установам та знайти
+                            партнерів, готових підтримати його реалізацію.
+                        {% endblocktrans %}
+                    </p>
+                    <p class="desc in" style="--d:.24s">
+                        {% blocktrans %}
+                            Фонд готує необхідні матеріали, презентує проєкт і веде переговори щодо можливих умов
+                            фінансування, узгоджуючи подальші кроки з міською радою.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            <ul class="steps">
+                <li class="step">
+                    <h5>{% trans "Підготовка" %}</h5>
+                    <h3>{% trans "Готуємо документи" %}</h3>
+                    <p>
+                        {% blocktrans %}
+                            Формуємо пакет матеріалів, який розкриває потребу громади, запропоноване рішення, вартість
+                            проєкту та очікувані результати.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li class="step">
+                    <h5>{% trans "Переговори" %}</h5>
+                    <h3>{% trans "Шукаємо партнерів" %}</h3>
+                    <p>
+                        {% blocktrans %}
+                            Представляємо проєкт міжнародним партнерам, обговорюємо можливі умови фінансування.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li class="step">
+                    <h5>{% trans "Координація" %}</h5>
+                    <h3>{% trans "Узгоджуємо подальші дії" %}</h3>
+                    <p>
+                        {% blocktrans %}
+                            Інформуємо міську раду про результати переговорів, обговорюємо пропозиції партнерів і
+                            погоджуємо наступні кроки.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="zdolbuniv-cache-mgmt">
+        <div class="wrap">
+            <div class="head-row">
+                <div class="rv">
+                    <h2>{% trans "Прозорий облік коштів і контроль витрат" %}</h2>
+                </div>
+                <div class="rv">
+                    <p class="lead">
+                        {% blocktrans %}
+                            Важливо не лише залучити фінансування, а й забезпечити <b>прозоре використання коштів</b>.
+                            Порядок
+                            обліку витрат і звітності визначатиметься умовами відповідної угоди про фінансування.
+                        {% endblocktrans %}
+                    </p>
+                </div>
+            </div>
+            <ul class="scenaries">
+                <li class="scenary">
+                    <h5>{% trans "Сценарій 1" %}</h5>
+                    <h3>{% trans "Кошти отримує REUA" %}</h3>
+                    <p>
+                        {% blocktrans %}
+                            Фонд веде окремий облік отриманих коштів, документально підтверджує витрати та звітує перед
+                            донором.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+                <li class="scenary">
+                    <h5>{% trans "Сценарій 2" %}</h5>
+                    <h3>{% trans "Кошти отримує замовник" %}</h3>
+                    <p>
+                        {% blocktrans %}
+                            Замовник самостійно веде облік і підтверджує витрати. REUA здійснює моніторинг за окремою
+                            угодою, не отримуючи права розпоряджатися коштами.
+                        {% endblocktrans %}
+                    </p>
+                </li>
+            </ul>
+            <ul class="pluses">
+                <li class="plus">
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}"/>
+                    {% trans "Облік коштів" %}
+                </li>
+                <li class="plus">
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}"/>
+                    {% trans "Перевірка витрат" %}
+                </li>
+                <li class="plus">
+                    <img src="{% static "reua/img/2026/zdolbuniv/check.svg" %}"/>
+                    {% trans "Звітність" %}
+                </li>
+            </ul>
+            <p class="lead">
+                {% blocktrans %}
+                    Витрати підтверджуватимуть банківськими виписками, договорами та актами, а виконання робіт –
+                    технічними
+                    звітами й фотоматеріалами. Розподіл відповідальності залежатиме від того, хто безпосередньо
+                    отримуватиме
+                    фінансування.
+                {% endblocktrans %}
+            </p>
+        </div>
+    </section>
+{% endblock %}

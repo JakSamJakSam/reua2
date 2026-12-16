@@ -41,3 +41,9 @@ def water2026(request):
     ctx = {
     }
     return render(request, '2026/index/water.html', ctx)
+
+
+def zdolbiniv2026(request):
+    ctx = {
+    }
+    return render(request, '2026/index/zdolbuniv.html', ctx)

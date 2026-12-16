@@ -1,7 +1,7 @@
 from .views import *
 from django.urls import path, include
 
-from .views.general2026 import index2026, water2026
+from .views.general2026 import index2026, water2026, zdolbiniv2026
 from .views.news import DetailWaterProjectView, ListWaterProjectView
 
 # app_name = 'reua'
@@ -21,7 +21,7 @@ urlpatterns = [
     # path('projects/<int:pk>/', DetailProjectView.as_view(), name='project-item'),
     # path('water/', WaterView.as_view(), name='water'),
     path('about/', AboutView.as_view(), name='about'),
-    path('rebuild/', RebuildView.as_view(), name='rebuild'),
+    path('zdolbiniv/', zdolbiniv2026, name='rebuild'),
     path('contacts/', ContactsView.as_view(), name='contacts'),
     path('news/', ListNewsView.as_view(), name='news-list'),
     path('news/<str:slug>/', DetailNewsView.as_view(), name='news-item'),
