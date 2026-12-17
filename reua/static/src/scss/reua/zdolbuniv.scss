@@ -1,41 +1,48 @@
+@use "sass:map";
+
 .zdolbuniv-hero {
-  padding: 96px 0;
+  padding: 48px 0;
+
+  h1 {
+    font-size: 30px;
+  }
+
 
   .head-row, .zdolbuniv-hero-row {
-    max-width: 70%;
+    max-width: 100%;
   }
 
   .zdolbuniv-hero-row {
     .lead {
       margin-top: 20px;
-      font-size: 20px;
+      font-size: 16px;
     }
   }
 
   .why {
-    margin-top: 48px;
+    margin-top: 24px;
     display: flex;
-    flex-direction: row;
-    padding: 48px 56px;
-    gap: 80px;
+    flex-direction: column;
+    padding: 24px 20px;
+    gap: 16px;
     background-color: var(--navy);
     border-radius: 24px;
     color: white;
 
     .c1 {
       flex: 1 1 auto;
-      width: 33%;
-      font-size: 26px;
+      width: 100%;
+      font-size: 18px;
       font-weight: 800;
       line-height: 130%;
     }
 
     .c2 {
       flex: 1 1 auto;
-      width: 66%;
+      width: 100%;
 
       p {
-        font-size: 22px;
+        font-size: 16px;
         line-height: 160%;
         font-weight: 500;
         margin-bottom: 22px;
@@ -46,19 +53,19 @@
       }
 
       p.small {
-        font-size: 18px;
+        font-size: 14px;
       }
     }
   }
 }
 
 .zdolbuniv-indficators {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--blue);
 
   .zdolbuniv-indficators-row {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 24px;
     flex-wrap: wrap;
 
@@ -70,24 +77,26 @@
     }
 
     .c-short {
-      width: 30%;
-      font-size: 13px;
+      width: 100%;
+      font-size: 12px;
       font-weight: 500;
 
       h5 {
         color: var(--blue);
-        font-size: 34px;
+        font-size: 30px;
         font-weight: 800;
         margin-bottom: 8px;
       }
     }
 
     .c-full {
-      width: 60%;
-      font-size: 18px;
+      width: 100%;
+      font-size: 14px;
       font-weight: 500;
       align-items: center;
       display: flex;
+      flex-direction: column;
+      gap: 24px;
 
       .c {
         flex: 1 1 auto;
@@ -95,21 +104,25 @@
 
       .b {
         margin-left: auto;
+
+        .btn-y {
+          text-wrap: wrap;
+        }
       }
     }
   }
 }
 
 .zdolbuniv-tech {
-  padding: 96px 0;
+  padding: 48px 0;
 
   h2 {
-    font-size: 44px;
+    font-size: 28px;
     font-weight: 900;
   }
 
   .lead {
-    font-size: 22px;
+    font-size: 16px;
     line-height: 160%;
     margin-bottom: 44px;
   }
@@ -122,11 +135,17 @@
 
   .steps {
     width: 100%;
-    height: auto;
+    overflow-x: auto;
+
+    img {
+      width: 100%;
+      min-width: 720px;
+      height: auto;
+    }
   }
 
   h3 {
-    font-size: 26px;
+    font-size: 18px;
     font-weight: 800;
     margin-bottom: 16px;
     margin-top: 32px;
@@ -134,13 +153,13 @@
 
   ul {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 16px;
     list-style: none;
     padding-left: 0;
 
     li {
-      width: 25%;
+      width: 100%;
       border-radius: 24px;
       padding: 16px;
       background-color: var(--sky);
@@ -159,21 +178,21 @@
 }
 
 .zdolbuniv-cowork {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--sky);
 
   .head-row {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 16px;
     align-items: start;
 
     .rv {
-      width: 50%;
+      width: 100%;
       flex: 1 1 auto;
 
       .lead {
-        font-size: 22px;
+        font-size: 16px;
         line-height: 160%;
 
         b {
@@ -182,7 +201,7 @@
       }
 
       h2 {
-        font-size: 44px;
+        font-size: 28px;
         font-weight: 900;
 
       }
@@ -191,34 +210,37 @@
   }
 
   .border-left-y {
-    border-left: 8px solid var(--yellow);
-    padding: 36px 48px;
+    border-left: 6px solid var(--yellow);
+    padding: 24px 20px;
     border-radius: 24px;
     background-color: var(--white);
-    margin: 80px 0;
-    font-size: 22px;
+    margin: 20px 0;
+    font-size: 14px;
     line-height: 160%;
   }
 
   .variants {
     display: flex;
-    flex-direction: row;
-    gap: 24px;
+    flex-direction: column;
+    gap: 16px;
     list-style: none;
     padding-left: 0;
-    margin: 80px 0;
+    margin: 40px 0;
 
     li {
-      width: 50%;
+      width: 100%;
       border-radius: 24px;
-      padding: 32px;
+      padding: 20px;
       background-color: var(--white);
       font-size: 16px;
       font-weight: 500;
       line-height: 140%;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
 
       h5 {
-        font-size: 18px;
+        font-size: 15px;
         font-weight: 800;
         margin: 8px 0;
       }
@@ -226,17 +248,18 @@
       img {
         height: 70px;
         width: auto;
+        align-self: center;
       }
 
       p {
-        font-size: 16px;
+        font-size: 14px;
         font-weight: 500;
         line-height: 160%;
         margin: 8px 0;
 
         &.desc {
           color: var(--blue);
-          font-size: 14px;
+          font-size: 13px;
 
         }
       }
@@ -244,16 +267,20 @@
     }
   }
 
+  .btn-y {
+    width: 100%;
+  }
+
 }
 
 .zdolbuniv-how-help {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--navy);
   color: white;
 
   .head-row {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 16px;
     align-items: start;
 
@@ -262,15 +289,15 @@
       flex: 1 1 auto;
 
       &:first-child {
-        width: 30%;
+        width: 100%;
       }
 
       &:last-child {
-        width: 60%;
+        width: 100%;
       }
 
       .lead {
-        font-size: 22px;
+        font-size: 16px;
         line-height: 160%;
         margin-bottom: 24px;
 
@@ -280,7 +307,7 @@
       }
 
       h2 {
-        font-size: 44px;
+        font-size: 28px;
         font-weight: 900;
 
       }
@@ -289,9 +316,10 @@
   }
 
   .steps {
+    margin-top: 22px;
     display: flex;
-    flex-direction: row;
-    gap: 89px;
+    flex-direction: column;
+    gap: 16px;
     list-style: none;
     padding-left: 0;
 
@@ -299,21 +327,11 @@
       background-color: var(--sky);
       color: var(--navy);
       border-radius: 24px;
-      padding: 32px;
+      padding: 20px;
       flex: 1 1 auto;
-      width: 30%;
+      width: 100%;
       position: relative;
-
-      &:not(:last-child)::after {
-        content: '';
-        position: absolute;
-        width: 53px;
-        height: 34px;
-        left: calc(100% + 18px);
-        top: 50%;
-        transform: translateY(-50%);
-        background: url('/static/reua/img/2026/zdolbuniv/arrow-right.svg') center / contain no-repeat;
-      }
+      font-size: 13px;
 
       h5 {
         font-weight: 700;
@@ -326,10 +344,10 @@
 
       h3 {
         font-weight: 800;
-        font-size: 24px;
+        font-size: 18px;
         line-height: 130%;
         color: var(--navy);
-        margin-bottom: 24px;
+        margin-bottom: 13px;
       }
 
       p {
@@ -340,22 +358,22 @@
 }
 
 .zdolbuniv-cache-mgmt {
-  padding: 96px 0;
+  padding: 48px 0;
   background-color: var(--sky);
 
   .head-row {
     display: flex;
-    flex-direction: row;
-    gap: 40px;
+    flex-direction: column;
+    gap: 20px;
     align-items: start;
 
 
     .rv {
       flex: 1 1 auto;
-      width: 50%;
+      width: 100%;
 
       .lead {
-        font-size: 22px;
+        font-size: 16px;
         line-height: 160%;
         margin-bottom: 24px;
 
@@ -365,7 +383,7 @@
       }
 
       h2 {
-        font-size: 44px;
+        font-size: 28px;
         font-weight: 900;
 
       }
@@ -373,72 +391,349 @@
     }
   }
 
-  .scenaries {
+  .cont {
     display: flex;
-    flex-direction: row;
-    gap: 24px;
-    list-style: none;
-    padding-left: 0;
-    margin: 40px 0;
+    flex-direction: column-reverse;
 
-    .scenary {
-      background-color: var(--white);
-      border-radius: 24px;
-      padding: 32px;
-      flex: 1 1 auto;
-      width: 50%;
+    .scenaries {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      list-style: none;
+      padding-left: 0;
+      margin: 40px 0;
 
-      h5 {
+      .scenary {
+        background-color: var(--white);
+        border-radius: 24px;
+        padding: 20px;
+        flex: 1 1 auto;
+        width: 100%;
+
+        h5 {
+          font-weight: 700;
+          font-size: 13px;
+          letter-spacing: 16%;
+          color: var(--blue);
+          text-transform: uppercase;
+          margin-bottom: 13px;
+        }
+
+        h3 {
+          font-weight: 800;
+          font-size: 18px;
+          line-height: 130%;
+          color: var(--navy);
+          margin-bottom: 24px;
+        }
+
+        p {
+          font-size: 14px;
+          line-height: 140%;
+        }
+      }
+    }
+
+    .pluses {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      list-style: none;
+      padding-left: 0;
+      margin: 40px 0;
+
+      .plus {
+        background-color: var(--white);
+        border-radius: 12px;
+        padding: 16px;
+        flex: 1 1 auto;
+        width: 100%;
+        border-bottom: 4px solid var(--yellow);
         font-weight: 700;
-        font-size: 13px;
-        letter-spacing: 16%;
-        color: var(--blue);
-        text-transform: uppercase;
-        margin-bottom: 13px;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+
+        img {
+          margin-right: 8px;
+        }
+      }
+    }
+
+    .lead {
+      font-size: 14px;
+      line-height: 160%;
+    }
+  }
+}
+
+@media (min-width: map.get($grid-breakpoints, md)) {
+  .zdolbuniv-hero {
+    padding: 96px 0;
+
+    h1 {
+      font-size: 36px;
+    }
+
+    .head-row, .zdolbuniv-hero-row {
+      max-width: 70%;
+    }
+
+    .zdolbuniv-hero-row {
+      .lead {
+        font-size: 20px;
+      }
+    }
+
+    .why {
+      margin-top: 48px;
+      flex-direction: row;
+      padding: 48px 56px;
+      gap: 80px;
+
+      .c1 {
+        font-size: 26px;
+        width: 33%;
       }
 
-      h3 {
-        font-weight: 800;
-        font-size: 24px;
-        line-height: 130%;
-        color: var(--navy);
-        margin-bottom: 24px;
-      }
+      .c2 {
+        width: 66%;
 
-      p {
-        line-height: 140%;
+        p {
+          font-size: 22px;
+        }
+
+        p.small {
+          font-size: 18px;
+        }
+
       }
     }
   }
 
-  .pluses {
-    display: flex;
-    flex-direction: row;
-    gap: 24px;
-    list-style: none;
-    padding-left: 0;
-    margin: 40px 0;
+  .zdolbuniv-indficators {
+    padding: 96px 0;
 
-    .plus {
-      background-color: var(--white);
-      border-radius: 12px;
-      padding: 16px;
-      flex: 1 1 auto;
-      width: 30%;
-      border-bottom: 4px solid var(--yellow);
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
+    .zdolbuniv-indficators-row {
+      flex-direction: row;
+
+      .c-short {
+        width: 30%;
+        font-size: 13px;
+
+        h5 {
+          font-size: 34px;
+        }
+      }
+
+      .c-full {
+        font-size: 18px;
+        width: 60%;
+        flex-direction: row;
+      }
+    }
+  }
+
+  .zdolbuniv-tech {
+    padding: 96px 0;
+
+    h2 {
+      font-size: 44px;
+    }
+
+    .lead {
+      font-size: 22px;
+    }
+
+    .steps {
+      overflow-x: hidden;
 
       img {
-        margin-right: 8px;
+        min-width: unset;
+      }
+    }
+
+    h3 {
+      font-size: 26px;
+    }
+
+    ul {
+      flex-direction: row;
+
+      li {
+        width: 25%;
       }
     }
   }
-  .lead {
-    font-size: 18px;
-    line-height: 160%;
 
+  .zdolbuniv-cowork {
+    padding: 96px 0;
+
+    .head-row {
+      flex-direction: row;
+
+      .rv {
+        width: 50%;
+
+        .lead {
+          font-size: 22px;
+        }
+
+        h2 {
+          font-size: 44px;
+        }
+      }
+
+    }
+
+    .border-left-y {
+      border-left: 8px solid var(--yellow);
+      padding: 36px 48px;
+      margin: 80px 0;
+      font-size: 22px;
+    }
+
+    .variants {
+      flex-direction: row;
+      gap: 24px;
+      margin: 80px 0;
+
+      li {
+        width: 50%;
+        padding: 32px;
+
+        h5 {
+          font-size: 18px;
+        }
+
+        p {
+          font-size: 16px;
+
+          &.desc {
+            font-size: 14px;
+          }
+        }
+
+        img {
+          align-self: start;
+        }
+      }
+    }
+
+    .btn-y {
+      width: auto;
+    }
+
+  }
+
+  .zdolbuniv-how-help {
+    padding: 96px 0;
+
+    .head-row {
+      flex-direction: row;
+
+      .rv {
+        &:first-child {
+          width: 30%;
+        }
+
+        &:last-child {
+          width: 60%;
+        }
+
+        .lead {
+          font-size: 22px;
+        }
+
+        h2 {
+          font-size: 44px;
+        }
+      }
+    }
+
+    .steps {
+      flex-direction: row;
+      gap: 89px;
+
+      .step {
+        width: 30%;
+        padding: 32px;
+        font-size: 16px;
+
+        h3 {
+          font-size: 24px;
+          margin-bottom: 24px;
+        }
+
+        &:not(:last-child)::after {
+          content: '';
+          position: absolute;
+          width: 53px;
+          height: 34px;
+          left: calc(100% + 18px);
+          top: 50%;
+          transform: translateY(-50%);
+          background: url('/static/reua/img/2026/zdolbuniv/arrow-right.svg') center / contain no-repeat;
+        }
+
+      }
+    }
+
+  }
+
+  .zdolbuniv-cache-mgmt {
+    padding: 96px 0;
+
+    .head-row {
+      flex-direction: row;
+      gap: 40px;
+
+      .rv {
+        width: 50%;
+
+        .lead {
+          font-size: 22px;
+        }
+
+        h2 {
+          font-size: 44px;
+        }
+      }
+    }
+
+    .cont {
+    flex-direction: column;
+
+      .scenaries {
+        flex-direction: row;
+        gap: 24px;
+
+        .scenary {
+          padding: 32px;
+          width: 50%;
+
+          h3 {
+            font-size: 24px;
+          }
+
+          p {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .pluses {
+        flex-direction: row;
+        gap: 24px;
+
+        .plus {
+          width: 30%;
+        }
+      }
+
+      .lead {
+        font-size: 18px;
+      }
+    }
   }
 }
