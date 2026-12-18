@@ -304,6 +304,9 @@ a {
 .d-inline-block {
   display: inline-block !important;
 }
+.d-inline {
+  display: inline !important;
+}
 
 .justify-content-center {
   justify-content: center;
@@ -382,6 +385,7 @@ a {
   .eyebrow{
     font-size: 13px;
   }
+
   .footer {
     .fgrid {
       grid-template-columns: 1.25fr 1fr 1.1fr 1.1fr 1fr;

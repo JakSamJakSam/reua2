@@ -15,6 +15,9 @@
     .d-#{$breakpoint}-inline-block {
       display: inline-block !important;
     }
+    .d-#{$breakpoint}-inline {
+      display: inline !important;
+    }
 
     .col-#{$breakpoint}-2 {
       flex: 0 0 auto;
