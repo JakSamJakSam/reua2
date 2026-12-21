@@ -4530,7 +4530,8 @@ Side menu
   font-size: 16px;
   line-height: 160%;
 }
-.zdolbuniv-cowork .head-row .rv .lead b {
+.zdolbuniv-cowork .head-row .rv .lead a {
+  font-weight: 800;
   color: var(--blue);
 }
 .zdolbuniv-cowork .head-row .rv h2 {
@@ -4956,4 +4957,4 @@ Side menu
   }
 }
 
-/*# sourceMappingURL=main-2026-12-18.css.map */
+/*# sourceMappingURL=main-2026-12-21.css.map */
