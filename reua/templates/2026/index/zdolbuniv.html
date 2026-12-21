@@ -76,7 +76,7 @@
                         {% trans "Проєкт включено до Єдиного проєктного портфеля Здолбунівської громади." %}
                     </div>
                     <div class="b">
-                        <a href="#" class="btn btn-y">
+                        <a href="https://dream.gov.ua/ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline" class="btn btn-y" target="_blank">
                             {% trans "Відкрити картку проєкту в DREAM" %}
                         </a>
                     </div>
@@ -109,7 +109,7 @@
                      alt="{% trans "Технологічна схема процесу" %}" class="tech d-inline d-md-none"/>
             {% endif %}
             <div class="steps">
-                <img src="{% static "reua/img/2026/zdolbuniv/steps.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                <img src="{% static "reua/img/2026/zdolbuniv/steps_uk.svg" %}" alt="{% trans "Шаги очищення" %}"/>
             </div>
             <p>
                 {% blocktrans %}
@@ -151,7 +151,7 @@
                             Щоб підготувати проєкт і знайти партнерів для його фінансування, Здолбунівська міська
                             рада
                             об'єднала зусилля з благодійним фондом «Відбудуємо нашу Україну». Співпрацю сторони
-                            <b>закріпили меморандумом</b>.
+                            <a href="{% url "news-item" slug="bf-vdbudumo-nashu-ukranu-rozshiryu-robotu-nad-nfrastrukturnimi-proktami" %}">закріпили меморандумом</a>.
                         {% endblocktrans %}
                     </p>
                 </div>
@@ -189,7 +189,7 @@
                     </p>
                 </li>
             </ul>
-            <a href='#' class="btn btn-y">
+            <a href='{% static "reua/pdf/Zdolbuniv.pdf" %}' class="btn btn-y">
                 {% trans "Переглянути меморандум" %}
             </a>
         </div>
