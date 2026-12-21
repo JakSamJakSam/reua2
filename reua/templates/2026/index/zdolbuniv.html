@@ -10,6 +10,7 @@
 
 {% block body %}
     {{ block.super }}
+    {% get_current_language as cur_lg %}
     <section class="zdolbuniv-hero">
         <div class="wrap">
             <div class="head-row">
@@ -76,10 +77,17 @@
                         {% trans "Проєкт включено до Єдиного проєктного портфеля Здолбунівської громади." %}
                     </div>
                     <div class="b">
-                        <a href="https://dream.gov.ua/ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline"
-                           class="btn btn-y" target="_blank">
-                            {% trans "Відкрити картку проєкту в DREAM" %}
-                        </a>
+                        {% if cur_lg == 'en' %}
+                            <a href="https://dream.gov.ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline"
+                               class="btn btn-y" target="_blank">
+                                {% trans "Відкрити картку проєкту в DREAM" %}
+                            </a>
+                        {% else %}
+                            <a href="https://dream.gov.ua/ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline"
+                               class="btn btn-y" target="_blank">
+                                {% trans "Відкрити картку проєкту в DREAM" %}
+                            </a>
+                        {% endif %}
                     </div>
                 </div>
             </div>
@@ -97,7 +105,6 @@
                     </p>
                 </div>
             </div>
-            {% get_current_language as cur_lg %}
             {% if cur_lg == 'en' %}
                 <img src="{% static "reua/img/2026/zdolbuniv/tech_proc_en.svg" %}"
                      alt="{% trans "Технологічна схема процесу" %}" class="tech d-none d-md-inline"/>
