@@ -76,7 +76,8 @@
                         {% trans "Проєкт включено до Єдиного проєктного портфеля Здолбунівської громади." %}
                     </div>
                     <div class="b">
-                        <a href="https://dream.gov.ua/ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline" class="btn btn-y" target="_blank">
+                        <a href="https://dream.gov.ua/ua/pip/DREAM-UA-170826-0CF88999?fromUri=/spp-pipeline"
+                           class="btn btn-y" target="_blank">
                             {% trans "Відкрити картку проєкту в DREAM" %}
                         </a>
                     </div>
@@ -109,7 +110,11 @@
                      alt="{% trans "Технологічна схема процесу" %}" class="tech d-inline d-md-none"/>
             {% endif %}
             <div class="steps">
-                <img src="{% static "reua/img/2026/zdolbuniv/steps_uk.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                {% if cur_lg == 'en' %}
+                    <img src="{% static "reua/img/2026/zdolbuniv/steps_en.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                {% else %}
+                    <img src="{% static "reua/img/2026/zdolbuniv/steps_uk.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                {% endif %}
             </div>
             <p>
                 {% blocktrans %}
