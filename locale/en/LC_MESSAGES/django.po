@@ -2098,7 +2098,7 @@ msgstr ""
 
 #: .\reua\templates\2026\index\zdolbuniv.html:198
 msgid "Переглянути меморандум"
-msgstr "View Memorandum of Understanding "
+msgstr "View Memorandum"
 
 #: .\reua\templates\2026\index\zdolbuniv.html:206
 msgid "Як REUA допомагає залучити фінансування"
