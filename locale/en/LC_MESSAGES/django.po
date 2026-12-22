@@ -24,10 +24,8 @@ msgid "Адреса"
 msgstr "Address"
 
 #: .\reua\admin.py:91
-#, fuzzy
-#| msgid "Актуальні проєкти"
 msgid "Соціальні мережі"
-msgstr "Actual projects"
+msgstr "Social networks"
 
 #: .\reua\admin.py:171
 msgid "Опублікувати обрані новини"
@@ -38,10 +36,8 @@ msgid "Приховати обрані новини"
 msgstr "Hide selected news"
 
 #: .\reua\enums.py:6
-#, fuzzy
-#| msgid "одиниць"
 msgid "Вінницька"
-msgstr "units"
+msgstr ""
 
 #: .\reua\enums.py:7
 msgid "Волинська"
@@ -108,10 +104,8 @@ msgid "Сумська"
 msgstr ""
 
 #: .\reua\enums.py:23
-#, fuzzy
-#| msgid "Маріупольський"
 msgid "Тернопільська"
-msgstr "Mariupol"
+msgstr ""
 
 #: .\reua\enums.py:24
 msgid "Харківська"
@@ -122,10 +116,8 @@ msgid "Херсонська"
 msgstr ""
 
 #: .\reua\enums.py:26
-#, fuzzy
-#| msgid "одиниць"
 msgid "Хмельницька"
-msgstr "units"
+msgstr ""
 
 #: .\reua\enums.py:27
 msgid "Черкаська"
@@ -618,28 +610,24 @@ msgid "Долгота"
 msgstr "Longitude"
 
 #: .\reua\models\site_models.py:128
-#, fuzzy
-#| msgid "Адреса"
 msgid "Адреса facebook"
-msgstr "Address"
+msgstr "Facebook URL"
 
 #: .\reua\models\site_models.py:129
-#, fuzzy
-#| msgid "Адреса"
 msgid "Адреса youtube"
-msgstr "Address"
+msgstr "Youtube URL"
 
 #: .\reua\models\site_models.py:130
 #, fuzzy
 #| msgid "Адреса"
 msgid "Адреса instagram"
-msgstr "Address"
+msgstr "Instagram URL"
 
 #: .\reua\models\site_models.py:131
 #, fuzzy
 #| msgid "Адреса"
 msgid "Адреса linkedin"
-msgstr "Address"
+msgstr "Linkedin URL"
 
 #: .\reua\models\site_models.py:137 .\reua\models\site_models.py:138
 msgid "Налаштування сайту"
@@ -756,8 +744,6 @@ msgid "Регіон"
 msgstr ""
 
 #: .\reua\models\waters.py:13
-#, fuzzy
-#| msgid "Долгота"
 msgid "Довгота"
 msgstr "Longitude"
 
@@ -1419,13 +1405,6 @@ msgid "Вартість проєкту"
 msgstr "Project cost"
 
 #: .\reua\templates\2026\index\water.html:35
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                        надійне рішення для громад, лікарень та критичної "
-#| "інфраструктури\n"
-#| "                        в умовах війни та надзвичайних ситуацій\n"
-#| "                        "
 msgid ""
 "\n"
 "                            надійне рішення для громад, лікарень та "
@@ -1468,11 +1447,6 @@ msgid "Як очищується вода"
 msgstr "How the Process Works"
 
 #: .\reua\templates\2026\index\water.html:76
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                        Стабільний потік <em>до 5 м³/год</em>\n"
-#| "                        "
 msgid ""
 "\n"
 "                            Стабільний потік <em>до 5 м³/год</em>\n"
@@ -1487,11 +1461,6 @@ msgid "до 100 000 л на добу"
 msgstr "up to 100,000 liters per day"
 
 #: .\reua\templates\2026\index\water.html:88
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                            Механічна очистка<big>6 м³/год</big>\n"
-#| "                            "
 msgid ""
 "\n"
 "                                Механічна очистка<big>6 м³/год</big>\n"
@@ -1526,11 +1495,6 @@ msgid "6 м³/год"
 msgstr "6 m³/h"
 
 #: .\reua\templates\2026\index\water.html:398
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                            Мембранна обробка<big>2 м³/год</big>\n"
-#| "                            "
 msgid ""
 "\n"
 "                                Мембранна обробка<big>2 м³/год</big>\n"
@@ -1832,11 +1796,6 @@ msgid "Температура"
 msgstr "Temperature"
 
 #: .\reua\templates\2026\index\water.html:1024
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                            Станція<br>працює<br><em>Онлайн</em>\n"
-#| "                            "
 msgid ""
 "\n"
 "                                Станція<br>працює<br><em>Онлайн</em>\n"
@@ -1879,14 +1838,6 @@ msgid "Єдина система в Україні"
 msgstr "A Unified Monitoring Network Across Ukraine"
 
 #: .\reua\templates\2026\index\water.html:1105
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                Національна цифрова карта всіх станцій ReH₂O забезпечує "
-#| "єдиний\n"
-#| "                контроль якості води, продуктивності та статусу станцій у "
-#| "реальному часі по всій Україні.\n"
-#| "                "
 msgid ""
 "\n"
 "                    Національна цифрова карта всіх станцій ReH₂O забезпечує "
@@ -1905,11 +1856,6 @@ msgid "Області зі станціями ReH₂O"
 msgstr "Regions with ReH₂O Plants"
 
 #: .\reua\templates\2026\index\water.html:1176
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                            Центр моніторингу<span>Київ</span>\n"
-#| "                            "
 msgid ""
 "\n"
 "                                Центр моніторингу<span>Київ</span>\n"
@@ -2609,16 +2555,6 @@ msgid "Статус:"
 msgstr "Status:"
 
 #: .\reua\templates\pages\about.html:14
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "                            Український благодійний фонд\n"
-#| "                            <b>«Відбудуємо нашу Україну»</b>\n"
-#| "                            був створений від початку повномасштабного "
-#| "вторгнення як відповідь на виклики війни та\n"
-#| "                            потребу допомагати людям у найскладніших "
-#| "умовах.\n"
-#| "                        "
 msgid ""
 "\n"
 "                            Український благодійний фонд\n"
