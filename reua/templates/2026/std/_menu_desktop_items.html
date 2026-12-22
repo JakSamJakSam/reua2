@@ -1,0 +1,63 @@
+{% for item in items %}
+    {% with children=item.child.all %}
+        {% if children %}
+            {% if is_submenu %}
+                <li class="nav-submenu-item has-children" role="none" data-menu-dropdown>
+                    <div class="nav-submenu-trigger">
+                        <a href="{{ item.url }}"
+                           role="menuitem"
+                           class="nav-submenu-link {% if item.disabled %}disabled{% endif %}">
+                            {{ item.localized_title }}
+                        </a>
+                        <button type="button"
+                                class="nav-submenu-toggle"
+                                aria-expanded="false"
+                                aria-haspopup="true"
+                                aria-label="{{ item.localized_title }}">
+                            <svg class="nav-submenu-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu nav-submenu-nested" role="menu">
+                        {% include "2026/std/_menu_desktop_items.html" with items=children is_submenu=True %}
+                    </ul>
+                </li>
+            {% else %}
+                <div class="nav-dropdown" data-menu-dropdown>
+                    <div class="nav-dropdown-trigger">
+                        <a href="{{ item.url }}"
+                           class="nav-dropdown-link {% if item.disabled %}disabled{% endif %}">
+                            {{ item.localized_title }}
+                        </a>
+                        <button type="button"
+                                class="nav-dropdown-toggle"
+                                aria-expanded="false"
+                                aria-haspopup="true"
+                                aria-label="{{ item.localized_title }}">
+                            <svg class="nav-dropdown-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu" role="menu">
+                        {% include "2026/std/_menu_desktop_items.html" with items=children is_submenu=True %}
+                    </ul>
+                </div>
+            {% endif %}
+        {% else %}
+            {% if is_submenu %}
+                <li class="nav-submenu-item" role="none">
+                    <a href="{{ item.url }}"
+                       role="menuitem"
+                       class="nav-submenu-link {% if item.disabled %}disabled{% endif %}">
+                        {{ item.localized_title }}
+                    </a>
+                </li>
+            {% else %}
+                <a href="{{ item.url }}"
+                   class="{% if item.disabled %}disabled{% endif %}">{{ item.localized_title }}</a>
+            {% endif %}
+        {% endif %}
+    {% endwith %}
+{% endfor %}

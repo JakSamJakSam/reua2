@@ -6,11 +6,8 @@
     <div class="wrap">
         <a class="logo" href="#"><img src="{% static 'reua/img/2026/logo/reua-logo-light.svg' %}"
                                       alt="REUA — Rebuild Our Ukraine"></a>
-        <nav class="nav d-none d-md-flex">
-            {% for menu_item in top_menu_items %}
-                <a href="{{ menu_item.url }}"
-                   class="{% if menu_item.disabled %}disabled{% endif %}">{{ menu_item.localized_title }}</a>
-            {% endfor %}
+        <nav class="nav d-none d-md-flex" aria-label="{% trans 'Основне меню' %}">
+            {% include "2026/std/_menu_desktop_items.html" with items=top_menu_items %}
         </nav>
 
         <div class="soc d-none d-md-flex">
@@ -61,12 +58,7 @@
     <div class="offcanvas-body">
         <nav class="side-menu">
             <ul class="side-menu-list">
-                {% for menu_item in top_menu_items %}
-                    <li>
-                        <a href="{{ menu_item.url }}"
-                           class="side-menu-link {% if menu_item.disabled %}disabled{% endif %}">{{ menu_item.localized_title }}</a>
-                    </li>
-                {% endfor %}
+                {% include "2026/std/_menu_mobile_items.html" with items=top_menu_items %}
                 <li class="socials pt-4">
                     <div class="d-inline-block">
                         {% include "2026/std/soicals.html" %}
