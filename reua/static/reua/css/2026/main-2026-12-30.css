@@ -3422,6 +3422,9 @@ Side menu
 .dims {
   padding-top: 20px;
 }
+.dims .head-row .rv .btn-y {
+  margin-top: 24px;
+}
 .dims .cards2 {
   display: flex;
   flex-direction: column;
@@ -4231,6 +4234,9 @@ Side menu
   }
   .specs .tbl .row i {
     font-size: 15px;
+  }
+  .dims .head-row .rv .btn-y {
+    margin-top: 0;
   }
   .dims .cards2 {
     flex-direction: row;
@@ -5250,4 +5256,4 @@ Side menu
   }
 }
 
-/*# sourceMappingURL=main-2026-12-29.css.map */
+/*# sourceMappingURL=main-2026-12-30.css.map */

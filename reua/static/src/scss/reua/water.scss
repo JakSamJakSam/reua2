@@ -1058,6 +1058,13 @@
 /* ---------- 05 Габарити ---------- */
 .dims {
   padding-top: 20px;
+  .head-row {
+    .rv {
+      .btn-y {
+        margin-top: 24px;
+      }
+    }
+  }
 
   .cards2 {
     display: flex;
@@ -2081,6 +2088,13 @@
     }
   }
   .dims {
+  .head-row {
+    .rv {
+      .btn-y {
+        margin-top: 0;
+      }
+    }
+  }
     .cards2 {
       flex-direction: row;
 
