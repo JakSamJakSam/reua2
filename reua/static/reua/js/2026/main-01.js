@@ -511,6 +511,97 @@ function init_monitoring_map() {
 
 }
 
+function init_horizontal_scrollbars() {
+  document.querySelectorAll('[data-hscroll]').forEach((container) => {
+    const viewport = container.querySelector('[data-hscroll-viewport]');
+    const bar = container.querySelector('[data-hscroll-bar]');
+    const thumb = container.querySelector('[data-hscroll-thumb]');
+    if (!viewport || !bar || !thumb) return;
+
+    const update = () => {
+      const clientWidth = viewport.clientWidth;
+      const scrollWidth = viewport.scrollWidth;
+      const maxScroll = scrollWidth - clientWidth;
+      if (maxScroll <= 1) {
+        bar.classList.add('is-hidden');
+        return;
+      }
+      bar.classList.remove('is-hidden');
+      const trackWidth = bar.clientWidth;
+      if (trackWidth <= 0) return;
+      const thumbWidth = Math.max(40, Math.min(trackWidth, Math.round(trackWidth * (clientWidth / scrollWidth))));
+      const maxThumbX = Math.max(0, trackWidth - thumbWidth);
+      const progress = Math.max(0, Math.min(1, viewport.scrollLeft / maxScroll));
+      thumb.style.width = `${thumbWidth}px`;
+      thumb.style.transform = `translateX(${maxThumbX * progress}px)`;
+    };
+
+    viewport.addEventListener('scroll', update, {passive: true});
+    window.addEventListener('resize', update);
+
+    const imgs = viewport.querySelectorAll('img');
+    if (typeof ResizeObserver !== 'undefined') {
+      const ro = new ResizeObserver(update);
+      ro.observe(viewport);
+      imgs.forEach((img) => ro.observe(img));
+    }
+    imgs.forEach((img) => img.addEventListener('load', update));
+
+    update();
+    requestAnimationFrame(update);
+
+    let dragging = false;
+    let pointerId = null;
+    let startX = 0;
+    let startScrollLeft = 0;
+
+    bar.addEventListener('pointerdown', (e) => {
+      const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+      if (maxScroll <= 1) return;
+      e.preventDefault();
+      const rect = bar.getBoundingClientRect();
+      const thumbWidth = thumb.getBoundingClientRect().width;
+      const maxThumbX = Math.max(1, rect.width - thumbWidth);
+      if (e.target !== thumb) {
+        const targetThumbX = Math.max(0, Math.min(maxThumbX, e.clientX - rect.left - thumbWidth / 2));
+        viewport.scrollLeft = (targetThumbX / maxThumbX) * maxScroll;
+      }
+      dragging = true;
+      pointerId = e.pointerId;
+      startX = e.clientX;
+      startScrollLeft = viewport.scrollLeft;
+      bar.classList.add('is-dragging');
+      try {
+        bar.setPointerCapture(e.pointerId);
+      } catch (_) {}
+    });
+
+    bar.addEventListener('pointermove', (e) => {
+      if (!dragging || e.pointerId !== pointerId) return;
+      const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+      if (maxScroll <= 1) return;
+      const rect = bar.getBoundingClientRect();
+      const thumbWidth = thumb.getBoundingClientRect().width;
+      const maxThumbX = Math.max(1, rect.width - thumbWidth);
+      const dx = e.clientX - startX;
+      viewport.scrollLeft = Math.max(0, Math.min(maxScroll, startScrollLeft + (dx / maxThumbX) * maxScroll));
+    });
+
+    const stopDrag = (e) => {
+      if (!dragging || e.pointerId !== pointerId) return;
+      dragging = false;
+      pointerId = null;
+      bar.classList.remove('is-dragging');
+      try {
+        bar.releasePointerCapture(e.pointerId);
+      } catch (_) {}
+    };
+
+    bar.addEventListener('pointerup', stopDrag);
+    bar.addEventListener('pointercancel', stopDrag);
+  });
+}
+
 init_header();
 init_menu();
 init_scrolls();
@@ -523,3 +614,4 @@ init_draws();
 init_footer();
 init_modal()
 init_monitoring_map();
+init_horizontal_scrollbars();

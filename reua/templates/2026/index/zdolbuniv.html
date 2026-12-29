@@ -116,12 +116,17 @@
                 <img src="{% static "reua/img/2026/zdolbuniv/tech_proc_uk_sm.svg" %}"
                      alt="{% trans "Технологічна схема процесу" %}" class="tech d-inline d-md-none"/>
             {% endif %}
-            <div class="steps">
-                {% if cur_lg == 'en' %}
-                    <img src="{% static "reua/img/2026/zdolbuniv/steps_en.svg" %}" alt="{% trans "Шаги очищення" %}"/>
-                {% else %}
-                    <img src="{% static "reua/img/2026/zdolbuniv/steps_uk.svg" %}" alt="{% trans "Шаги очищення" %}"/>
-                {% endif %}
+            <div class="steps-scroll" data-hscroll>
+                <div class="steps" data-hscroll-viewport>
+                    {% if cur_lg == 'en' %}
+                        <img src="{% static "reua/img/2026/zdolbuniv/steps_en.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                    {% else %}
+                        <img src="{% static "reua/img/2026/zdolbuniv/steps_uk.svg" %}" alt="{% trans "Шаги очищення" %}"/>
+                    {% endif %}
+                </div>
+                <div class="hscroll-bar" data-hscroll-bar aria-hidden="true">
+                    <div class="hscroll-thumb" data-hscroll-thumb></div>
+                </div>
             </div>
             <p>
                 {% blocktrans %}
