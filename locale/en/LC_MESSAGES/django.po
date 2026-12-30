@@ -1684,7 +1684,6 @@ msgid "підключення до зовнішніх мереж"
 msgstr "сonnection to external utilities"
 
 #: .\reua\templates\2026\index\water.html:749
-#, fuzzy
 #| msgid "Основне зображення"
 msgid "Технічне креслення"
 msgstr "Technical Drawing"
