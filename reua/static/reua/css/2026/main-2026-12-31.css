@@ -189,6 +189,15 @@ a.disabled {
   border: 1.5px solid rgba(0, 23, 57, 0.2);
 }
 
+.btn-b {
+  border: 1.5px solid var(--blue);
+  color: var(--blue);
+  --bs-btn-active-color: var(--navy);
+  --bs-btn-active-bg: var(--blue);
+  --bs-btn-hover-bg: var(--blue);
+  --bs-btn-active-border-color: none;
+}
+
 .btn-sm {
   height: 44px;
   padding: 0 20px;
@@ -3535,6 +3544,18 @@ Side menu
   transition: opacity 0.7s var(--ease);
   transition-delay: var(--ld, 0s);
 }
+.dims .cards2 .dcard.drawn .row {
+  flex-direction: column;
+  align-items: start;
+  gap: 16px;
+}
+.dims .cards2 .dcard.drawn .row .rv {
+  margin-left: 0;
+  width: 100%;
+}
+.dims .cards2 .dcard.drawn .row .rv .btn {
+  width: 100%;
+}
 .dims .cards2 .dcard.drawn .dw .fd {
   opacity: 1;
 }
@@ -4240,6 +4261,17 @@ Side menu
   }
   .dims .cards2 {
     flex-direction: row;
+  }
+  .dims .cards2 .dcard.drawn .row {
+    flex-direction: row;
+    align-items: center;
+  }
+  .dims .cards2 .dcard.drawn .row .rv {
+    margin-left: auto;
+    width: auto;
+  }
+  .dims .cards2 .dcard.drawn .row .rv .btn {
+    width: auto;
   }
   .dims .cards2 .dcard {
     flex: 1 1 auto;
@@ -5256,4 +5288,4 @@ Side menu
   }
 }
 
-/*# sourceMappingURL=main-2026-12-30.css.map */
+/*# sourceMappingURL=main-2026-12-31.css.map */

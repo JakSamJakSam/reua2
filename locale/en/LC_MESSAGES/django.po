@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:23+0200\n"
+"POT-Creation-Date: 2026-12-30 15:41+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1660,10 +1660,10 @@ msgstr "Foundation Size"
 
 #: .\reua\templates\2026\index\water.html:729
 #: .\reua\templates\2026\index\water.html:733
-#: .\reua\templates\2026\index\water.html:800
-#: .\reua\templates\2026\index\water.html:858
-#: .\reua\templates\2026\index\water.html:871
-#: .\reua\templates\2026\index\water.html:885
+#: .\reua\templates\2026\index\water.html:809
+#: .\reua\templates\2026\index\water.html:867
+#: .\reua\templates\2026\index\water.html:880
+#: .\reua\templates\2026\index\water.html:894
 msgid "мм"
 msgstr "mm"
 
@@ -1675,127 +1675,133 @@ msgstr "Min. Foundation"
 msgid "Вага в роботі"
 msgstr "Operating Weight"
 
-#: .\reua\templates\2026\index\water.html:742
+#: .\reua\templates\2026\index\water.html:744
 msgid "Розріз А–А"
 msgstr "Section A–A"
 
-#: .\reua\templates\2026\index\water.html:743
+#: .\reua\templates\2026\index\water.html:745
 msgid "підключення до зовнішніх мереж"
 msgstr "сonnection to external utilities"
 
-#: .\reua\templates\2026\index\water.html:799
-#: .\reua\templates\2026\index\water.html:885
+#: .\reua\templates\2026\index\water.html:749
+#, fuzzy
+#| msgid "Основне зображення"
+msgid "Технічне креслення"
+msgstr "Technical Drawing"
+
+#: .\reua\templates\2026\index\water.html:808
+#: .\reua\templates\2026\index\water.html:894
 msgid "Подача вихідної води"
 msgstr "Raw water inlet"
 
-#: .\reua\templates\2026\index\water.html:801
+#: .\reua\templates\2026\index\water.html:810
 msgid "поліетилен"
 msgstr "polyethylene"
 
-#: .\reua\templates\2026\index\water.html:857
+#: .\reua\templates\2026\index\water.html:866
 msgid "Скид у каналізацію"
 msgstr "Wastewater Discharge to Sewer"
 
-#: .\reua\templates\2026\index\water.html:859
+#: .\reua\templates\2026\index\water.html:868
 msgid "ПВХ, через гідрозатвор"
 msgstr "PVC, via a water trap"
 
-#: .\reua\templates\2026\index\water.html:871
+#: .\reua\templates\2026\index\water.html:880
 msgid "Майданчик або фундамент не менше "
 msgstr "Site or foundation measuring at least "
 
-#: .\reua\templates\2026\index\water.html:878
+#: .\reua\templates\2026\index\water.html:887
 msgid "Електроживлення 220 В, 50 Гц"
 msgstr "Power supply: 220 V, 50 Hz"
 
-#: .\reua\templates\2026\index\water.html:892
+#: .\reua\templates\2026\index\water.html:901
 msgid "Скид у каналізацію Ø110&nbsp;мм через гідрозатвор"
 msgstr "Wastewater discharge to sewer: Ø110&nbsp;mm, via a water seal"
 
-#: .\reua\templates\2026\index\water.html:901
+#: .\reua\templates\2026\index\water.html:910
 msgid "Програма ReH₂O"
 msgstr "ReH₂O Program"
 
-#: .\reua\templates\2026\index\water.html:902
+#: .\reua\templates\2026\index\water.html:911
 msgid "Дистанційний<br>моніторинг"
 msgstr "Remote<br>monitoring"
 
-#: .\reua\templates\2026\index\water.html:904
+#: .\reua\templates\2026\index\water.html:913
 msgid ""
 "Система віддаленого моніторингу  забезпечує онлайн-контроль роботи станції."
 msgstr ""
 "The remote monitoring system enables real-time monitoring of plant "
 "operations."
 
-#: .\reua\templates\2026\index\water.html:923
+#: .\reua\templates\2026\index\water.html:932
 msgid "ЗАХИЩЕНА ПЕРЕДАЧА ДАНИХ (4G/LTE)"
 msgstr "SECURE DATA TRANSMISSION (4G/LTE)"
 
-#: .\reua\templates\2026\index\water.html:931
+#: .\reua\templates\2026\index\water.html:940
 msgid "Моніторинг станцій ReH₂O"
 msgstr "ReH₂O Plant Monitoring"
 
-#: .\reua\templates\2026\index\water.html:936
+#: .\reua\templates\2026\index\water.html:945
 msgid "Якість води"
 msgstr "Water Quality"
 
-#: .\reua\templates\2026\index\water.html:937
+#: .\reua\templates\2026\index\water.html:946
 msgid "В нормі"
 msgstr "Within normal range"
 
-#: .\reua\templates\2026\index\water.html:942
+#: .\reua\templates\2026\index\water.html:951
 msgid "Робота станції"
 msgstr "Plant Status"
 
-#: .\reua\templates\2026\index\water.html:943
+#: .\reua\templates\2026\index\water.html:952
 msgid "Онлайн"
 msgstr "Online"
 
-#: .\reua\templates\2026\index\water.html:949
+#: .\reua\templates\2026\index\water.html:958
 msgid "Продуктивність"
 msgstr "Flow Rate"
 
-#: .\reua\templates\2026\index\water.html:950
+#: .\reua\templates\2026\index\water.html:959
 msgid "м³/год"
 msgstr "m³/h"
 
-#: .\reua\templates\2026\index\water.html:979
+#: .\reua\templates\2026\index\water.html:988
 msgid "Тиск"
 msgstr "Pressure"
 
-#: .\reua\templates\2026\index\water.html:980
+#: .\reua\templates\2026\index\water.html:989
 msgid "pH"
 msgstr "pH"
 
-#: .\reua\templates\2026\index\water.html:981
+#: .\reua\templates\2026\index\water.html:990
 msgid "Каламутність"
 msgstr "Turbidity"
 
-#: .\reua\templates\2026\index\water.html:982
+#: .\reua\templates\2026\index\water.html:991
 msgid "Електропровідність"
 msgstr "Electrical Conductivity"
 
-#: .\reua\templates\2026\index\water.html:983
+#: .\reua\templates\2026\index\water.html:992
 msgid "Витрата води"
 msgstr "Water Consumption"
 
-#: .\reua\templates\2026\index\water.html:984
+#: .\reua\templates\2026\index\water.html:993
 msgid "Рівень у резервуарі"
 msgstr "Tank Water Level"
 
-#: .\reua\templates\2026\index\water.html:985
+#: .\reua\templates\2026\index\water.html:994
 msgid "Озон"
 msgstr "Ozone"
 
-#: .\reua\templates\2026\index\water.html:986
+#: .\reua\templates\2026\index\water.html:995
 msgid "Енергоспоживання"
 msgstr "Energy Consumption"
 
-#: .\reua\templates\2026\index\water.html:987
+#: .\reua\templates\2026\index\water.html:996
 msgid "Температура"
 msgstr "Temperature"
 
-#: .\reua\templates\2026\index\water.html:1024
+#: .\reua\templates\2026\index\water.html:1033
 msgid ""
 "\n"
 "                                Станція<br>працює<br><em>Онлайн</em>\n"
@@ -1805,39 +1811,39 @@ msgstr ""
 "                            Plant<br>Status<br><em>Online</em>\n"
 "                        "
 
-#: .\reua\templates\2026\index\water.html:1054
+#: .\reua\templates\2026\index\water.html:1063
 msgid "Онлайн-контроль роботи станції 24/7"
 msgstr "24/7 monitoring of plant operations"
 
-#: .\reua\templates\2026\index\water.html:1060
+#: .\reua\templates\2026\index\water.html:1069
 msgid "Поточні показники якості води та продуктивності"
 msgstr "Real-time water quality and performance data"
 
-#: .\reua\templates\2026\index\water.html:1067
+#: .\reua\templates\2026\index\water.html:1076
 msgid "Автоматичні сповіщення про відхилення"
 msgstr "Automatic alerts for deviations from normal operating parameters"
 
-#: .\reua\templates\2026\index\water.html:1077
+#: .\reua\templates\2026\index\water.html:1086
 msgid "Віддалена діагностика та підтримка"
 msgstr "Remote diagnostics and technical support"
 
-#: .\reua\templates\2026\index\water.html:1085
+#: .\reua\templates\2026\index\water.html:1094
 msgid "Формування звітів"
 msgstr "Report generation"
 
-#: .\reua\templates\2026\index\water.html:1094
+#: .\reua\templates\2026\index\water.html:1103
 msgid "Доступ для команди партнерів"
 msgstr "Access for Partner Teams"
 
-#: .\reua\templates\2026\index\water.html:1102
+#: .\reua\templates\2026\index\water.html:1111
 msgid "Карта станцій"
 msgstr "Water Treatment Plant Map"
 
-#: .\reua\templates\2026\index\water.html:1103
+#: .\reua\templates\2026\index\water.html:1112
 msgid "Єдина система в Україні"
 msgstr "A Unified Monitoring Network Across Ukraine"
 
-#: .\reua\templates\2026\index\water.html:1105
+#: .\reua\templates\2026\index\water.html:1114
 msgid ""
 "\n"
 "                    Національна цифрова карта всіх станцій ReH₂O забезпечує "
@@ -1851,11 +1857,11 @@ msgstr ""
 "enables                  centralized, real-time monitoring of water quality, "
 "performance, and plant status across Ukraine                "
 
-#: .\reua\templates\2026\index\water.html:1172
+#: .\reua\templates\2026\index\water.html:1181
 msgid "Області зі станціями ReH₂O"
 msgstr "Regions with ReH₂O Plants"
 
-#: .\reua\templates\2026\index\water.html:1176
+#: .\reua\templates\2026\index\water.html:1185
 msgid ""
 "\n"
 "                                Центр моніторингу<span>Київ</span>\n"
@@ -1865,16 +1871,16 @@ msgstr ""
 "                            <span>Kyiv</span>Monitoring Center\n"
 "                        "
 
-#: .\reua\templates\2026\index\water.html:1180
+#: .\reua\templates\2026\index\water.html:1189
 msgid "Дані з усіх станцій сходяться в одну систему"
 msgstr "Data from all plants are consolidated into a single monitoring system"
 
 #: .\reua\templates\2026\index\zdolbuniv.html:8
-#: .\reua\templates\2026\index\zdolbuniv.html:17
+#: .\reua\templates\2026\index\zdolbuniv.html:18
 msgid "Інфраструктурний проєкт у Здолбунові"
 msgstr "Infrastructure Project in Zdolbuniv"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:23
+#: .\reua\templates\2026\index\zdolbuniv.html:24
 msgid ""
 "\n"
 "                            Здолбунівська громада готує проєкт будівництва "
@@ -1891,11 +1897,11 @@ msgstr ""
 "providing essential infrastructure to support the community’s future "
 "development and protect the environment.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:33
+#: .\reua\templates\2026\index\zdolbuniv.html:34
 msgid "Чому громаді потрібні власні очисні споруди"
 msgstr "Why the Community Needs Its Own Wastewater Treatment Plant"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:37
+#: .\reua\templates\2026\index\zdolbuniv.html:38
 msgid ""
 "\n"
 "                            Наразі в Здолбунівській міській територіальній "
@@ -1907,7 +1913,7 @@ msgstr ""
 "The Zdolbuniv municipal community <b>currently has no wastewater treatment "
 "plant</b>.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:43
+#: .\reua\templates\2026\index\zdolbuniv.html:44
 msgid ""
 "\n"
 "                            Будівництво власного комплексу очисних споруд "
@@ -1925,49 +1931,50 @@ msgstr ""
 "municipal infrastructure and help protect local "
 "waterways.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:57
+#: .\reua\templates\2026\index\zdolbuniv.html:58
 msgid "363,5 млн грн"
 msgstr "UAH 363.5 million"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:59
+#: .\reua\templates\2026\index\zdolbuniv.html:60
 msgid "Орієнтовна вартість проєкту"
 msgstr "Estimated project cost"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:63
+#: .\reua\templates\2026\index\zdolbuniv.html:64
 msgid "36 місяців"
 msgstr "36 months"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:65
+#: .\reua\templates\2026\index\zdolbuniv.html:66
 msgid "Планова тривалість реалізації"
 msgstr "Planned implementation period"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:69
+#: .\reua\templates\2026\index\zdolbuniv.html:70
 msgid "Інвестиційне ТЕО"
 msgstr "Investment Feasibility Study"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:71
+#: .\reua\templates\2026\index\zdolbuniv.html:72
 msgid "Поточний статус проєкту в DREAM"
 msgstr "Current project status in DREAM"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:76
+#: .\reua\templates\2026\index\zdolbuniv.html:77
 msgid "Проєкт включено до Єдиного проєктного портфеля Здолбунівської громади."
 msgstr ""
 "The project is included in the Zdolbuniv municipality’s Single Project "
 "Portfolio."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:81
+#: .\reua\templates\2026\index\zdolbuniv.html:83
+#: .\reua\templates\2026\index\zdolbuniv.html:88
 msgid "Відкрити картку проєкту в DREAM"
 msgstr "View Project in DREAM"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:92
-#: .\reua\templates\2026\index\zdolbuniv.html:103
-#: .\reua\templates\2026\index\zdolbuniv.html:105
-#: .\reua\templates\2026\index\zdolbuniv.html:108
+#: .\reua\templates\2026\index\zdolbuniv.html:100
 #: .\reua\templates\2026\index\zdolbuniv.html:110
+#: .\reua\templates\2026\index\zdolbuniv.html:112
+#: .\reua\templates\2026\index\zdolbuniv.html:115
+#: .\reua\templates\2026\index\zdolbuniv.html:117
 msgid "Технологічна схема процесу"
 msgstr "Wastewater Treatment Process Flow"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:94
+#: .\reua\templates\2026\index\zdolbuniv.html:102
 msgid ""
 "\n"
 "                            Каналізаційні очисні споруди з мембранним "
@@ -1978,12 +1985,12 @@ msgstr ""
 " Wastewater treatment plant with a membrane bioreactor "
 "(MBR)                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:114
-#: .\reua\templates\2026\index\zdolbuniv.html:116
+#: .\reua\templates\2026\index\zdolbuniv.html:122
+#: .\reua\templates\2026\index\zdolbuniv.html:124
 msgid "Шаги очищення"
 msgstr "Treatment steps"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:120
+#: .\reua\templates\2026\index\zdolbuniv.html:132
 msgid ""
 "\n"
 "                    Від мембранного модуля (MBR): рециркуляція активного "
@@ -1994,31 +2001,31 @@ msgstr ""
 "Activated sludge from the membrane module (MBR) is recirculated, and excess "
 "sludge is removed.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:125
+#: .\reua\templates\2026\index\zdolbuniv.html:137
 msgid "Переваги MBR-технології"
 msgstr "Benefits of MBR Technology"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:130
+#: .\reua\templates\2026\index\zdolbuniv.html:142
 msgid "Висока якість очищення"
 msgstr "High-quality treated water"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:134
+#: .\reua\templates\2026\index\zdolbuniv.html:146
 msgid "Компактність"
 msgstr "Compact footprint"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:138
+#: .\reua\templates\2026\index\zdolbuniv.html:150
 msgid "Можливість повторного використання води"
 msgstr "Potential for water reuse"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:142
+#: .\reua\templates\2026\index\zdolbuniv.html:154
 msgid "Стабільна робота при змінному навантаженні"
 msgstr "Reliable performance under varying loads"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:151
+#: .\reua\templates\2026\index\zdolbuniv.html:163
 msgid "Спільна робота громади та REUA"
 msgstr "Partnership Between the Community and REUA"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:156
+#: .\reua\templates\2026\index\zdolbuniv.html:168
 #, python-format
 msgid ""
 "\n"
@@ -2036,7 +2043,7 @@ msgstr ""
 "partnership has been <a href=\"%(news_url)s\">formalised through a "
 "Memorandum of Understanding (MoU)</a>.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:165
+#: .\reua\templates\2026\index\zdolbuniv.html:177
 msgid ""
 "\n"
 "                    Міська рада представляє інтереси громади та визначає "
@@ -2051,12 +2058,12 @@ msgstr ""
 "partners and explores potential funding "
 "opportunities.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:173
-#: .\reua\templates\2026\index\zdolbuniv.html:174
+#: .\reua\templates\2026\index\zdolbuniv.html:185
+#: .\reua\templates\2026\index\zdolbuniv.html:186
 msgid "Здолбунівська міська рада"
 msgstr "Zdolbuniv City Council"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:176
+#: .\reua\templates\2026\index\zdolbuniv.html:188
 msgid ""
 "\n"
 "                            Представляє інтереси громади, визначає потреби "
@@ -2067,11 +2074,11 @@ msgstr ""
 "Represents the community’s interests, identifies its needs and agrees on the "
 "next steps towards project implementation."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:183
+#: .\reua\templates\2026\index\zdolbuniv.html:195
 msgid "Благодійний фонд REUA"
 msgstr "REUA Charitable Foundation"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:185
+#: .\reua\templates\2026\index\zdolbuniv.html:197
 msgid ""
 "\n"
 "                            Готує проєктні матеріали для потенційних "
@@ -2084,7 +2091,7 @@ msgstr ""
 "Prepares project materials for prospective donors, presents the project to "
 "international partners and coordinates funding discussions."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:191
+#: .\reua\templates\2026\index\zdolbuniv.html:203
 msgid ""
 "\n"
 "                            Фонд працює безоплатно та не бере фінансових "
@@ -2096,15 +2103,15 @@ msgstr ""
 "undertake any financial commitments on behalf of the City "
 "Council.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:198
+#: .\reua\templates\2026\index\zdolbuniv.html:210
 msgid "Переглянути меморандум"
 msgstr "View Memorandum"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:206
+#: .\reua\templates\2026\index\zdolbuniv.html:218
 msgid "Як REUA допомагає залучити фінансування"
 msgstr "How REUA Helps Mobilise Funding"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:210
+#: .\reua\templates\2026\index\zdolbuniv.html:222
 msgid ""
 "\n"
 "                            Будівництво очисних споруд потребує значних "
@@ -2122,7 +2129,7 @@ msgstr ""
 "project to international donors and financial institutions and engage "
 "partners willing to support its implementation.                             "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:219
+#: .\reua\templates\2026\index\zdolbuniv.html:231
 msgid ""
 "\n"
 "                            Фонд готує необхідні матеріали, презентує проєкт "
@@ -2136,15 +2143,15 @@ msgstr ""
 "project and conducts discussions on potential funding terms, coordinating "
 "the next steps with the City Council.                        "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:228
+#: .\reua\templates\2026\index\zdolbuniv.html:240
 msgid "Підготовка"
 msgstr "Preparation"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:229
+#: .\reua\templates\2026\index\zdolbuniv.html:241
 msgid "Готуємо документи"
 msgstr "Prepare Documents"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:231
+#: .\reua\templates\2026\index\zdolbuniv.html:243
 msgid ""
 "\n"
 "                            Формуємо пакет матеріалів, який розкриває "
@@ -2158,15 +2165,15 @@ msgstr ""
 "community’s needs, the proposed solution, the estimated project cost and the "
 "expected outcomes."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:239
+#: .\reua\templates\2026\index\zdolbuniv.html:251
 msgid "Переговори"
 msgstr "Negotiations"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:240
+#: .\reua\templates\2026\index\zdolbuniv.html:252
 msgid "Шукаємо партнерів"
 msgstr "Engaging Potential Partners"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:242
+#: .\reua\templates\2026\index\zdolbuniv.html:254
 msgid ""
 "\n"
 "                            Представляємо проєкт міжнародним партнерам, "
@@ -2177,15 +2184,15 @@ msgstr ""
 "Presentation of the project to international partners and discussion of "
 "potential funding terms.                    "
 
-#: .\reua\templates\2026\index\zdolbuniv.html:248
+#: .\reua\templates\2026\index\zdolbuniv.html:260
 msgid "Координація"
 msgstr "Coordination"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:249
+#: .\reua\templates\2026\index\zdolbuniv.html:261
 msgid "Узгоджуємо подальші дії"
 msgstr "Coordinating Next Steps"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:251
+#: .\reua\templates\2026\index\zdolbuniv.html:263
 msgid ""
 "\n"
 "                            Інформуємо міську раду про результати "
@@ -2197,11 +2204,11 @@ msgstr ""
 "Reporting the outcomes of funding discussions to the City Council, jointly "
 "reviewing partners’ proposals and agreeing on the next steps."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:264
+#: .\reua\templates\2026\index\zdolbuniv.html:276
 msgid "Прозорий облік коштів і контроль витрат"
 msgstr "Financial Transparency and Expenditure Oversight"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:268
+#: .\reua\templates\2026\index\zdolbuniv.html:280
 msgid ""
 "\n"
 "                            Важливо не лише залучити фінансування, а й "
@@ -2218,15 +2225,15 @@ msgstr ""
 "financial reporting requirements will be governed by the terms of the "
 "relevant funding agreement."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:281
+#: .\reua\templates\2026\index\zdolbuniv.html:293
 msgid "Сценарій 1"
 msgstr "Scenario 1"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:282
+#: .\reua\templates\2026\index\zdolbuniv.html:294
 msgid "Кошти отримує REUA"
 msgstr "REUA as the Funding Recipient"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:284
+#: .\reua\templates\2026\index\zdolbuniv.html:296
 msgid ""
 "\n"
 "                                    Фонд веде окремий облік отриманих "
@@ -2241,15 +2248,15 @@ msgstr ""
 "ensures that all expenditure is supported by appropriate documentation and "
 "reports to the donor."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:293
+#: .\reua\templates\2026\index\zdolbuniv.html:305
 msgid "Сценарій 2"
 msgstr "Scenario 2"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:294
+#: .\reua\templates\2026\index\zdolbuniv.html:306
 msgid "Кошти отримує замовник"
 msgstr "Project Owner as the Funding Recipient"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:296
+#: .\reua\templates\2026\index\zdolbuniv.html:308
 msgid ""
 "\n"
 "                                    Замовник самостійно веде облік і "
@@ -2265,19 +2272,19 @@ msgstr ""
 "expenditure under a separate agreement, without any authority to manage or "
 "disburse the funds."
 
-#: .\reua\templates\2026\index\zdolbuniv.html:307
+#: .\reua\templates\2026\index\zdolbuniv.html:319
 msgid "Облік коштів"
 msgstr "Financial Record-Keeping"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:311
+#: .\reua\templates\2026\index\zdolbuniv.html:323
 msgid "Перевірка витрат"
 msgstr "Expenditure Verification"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:315
+#: .\reua\templates\2026\index\zdolbuniv.html:327
 msgid "Звітність"
 msgstr "Reporting"
 
-#: .\reua\templates\2026\index\zdolbuniv.html:321
+#: .\reua\templates\2026\index\zdolbuniv.html:333
 msgid ""
 "\n"
 "                            Витрати підтверджуватимуть банківськими "
@@ -2298,7 +2305,7 @@ msgstr ""
 
 #: .\reua\templates\2026\std\feedback_form.html:4
 #: .\reua\templates\2026\std\footer.html:29
-#: .\reua\templates\2026\std\menu.html:80
+#: .\reua\templates\2026\std\menu.html:72
 msgid "Напишіть нам"
 msgstr "Contact us"
 
@@ -2334,6 +2341,12 @@ msgstr "Contact Us"
 #: .\reua\templates\2026\std\footer.html:36
 msgid "БФ «Відбудуємо нашу Україну»"
 msgstr "Rebuild Our Ukraine Charitable Foundation"
+
+#: .\reua\templates\2026\std\menu.html:9
+#, fuzzy
+#| msgid "Основне зображення"
+msgid "Основне меню"
+msgstr "General image"
 
 #: .\reua\templates\2026\std\message_modal.html:15
 msgid "Дякуємо!"

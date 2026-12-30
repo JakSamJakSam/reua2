@@ -115,6 +115,15 @@ a {
   border: 1.5px solid rgba(0, 23, 57, .2);
 }
 
+.btn-b {
+  border: 1.5px solid var(--blue);
+  color: var(--blue);
+  --bs-btn-active-color: var(--navy);
+  --bs-btn-active-bg: var(--blue);
+  --bs-btn-hover-bg: var(--blue);
+  --bs-btn-active-border-color: none;
+}
+
 .btn-sm {
   height: 44px;
   padding: 0 20px;

@@ -962,19 +962,20 @@
       display: block;
       margin: 0 auto;
     }
-      #technicalVideo {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        opacity: 0;
-        pointer-events: none;
-      }
 
-      #technicalCanvas {
-        display: block;
-        width: 100%;
-        height: 100%;
-      }
+    #technicalVideo {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #technicalCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
 
   }
 }
@@ -1058,6 +1059,7 @@
 /* ---------- 05 Габарити ---------- */
 .dims {
   padding-top: 20px;
+
   .head-row {
     .rv {
       .btn-y {
@@ -1196,6 +1198,21 @@
       }
 
       &.drawn {
+        .row {
+          flex-direction: column;
+          align-items: start;
+          gap: 16px;
+
+          .rv {
+            margin-left: 0;
+            width: 100%;
+
+            .btn {
+              width: 100%;
+            }
+          }
+        }
+
         .dw {
           .fd {
             opacity: 1;
@@ -2088,17 +2105,35 @@
     }
   }
   .dims {
-  .head-row {
-    .rv {
-      .btn-y {
-        margin-top: 0;
+    .head-row {
+      .rv {
+        .btn-y {
+          margin-top: 0;
+        }
       }
     }
-  }
+
     .cards2 {
       flex-direction: row;
 
       .dcard {
+        &.drawn {
+          .row {
+            flex-direction: row;
+            align-items: center;
+
+            .rv {
+              margin-left: auto;
+              width: auto;
+
+              .btn {
+                width: auto;
+              }
+
+            }
+          }
+        }
+
         flex: 1 1 auto;
 
         .facts {
